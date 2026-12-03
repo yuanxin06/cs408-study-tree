@@ -1,0 +1,1665 @@
+{
+  "subject": "操作系统",
+  "slug": "operating-systems",
+  "english": "OPERATING SYSTEMS",
+  "offset": 11,
+  "pages": 371,
+  "chapterDescriptions": [
+    "系统怎样管理资源",
+    "程序怎样并发运行",
+    "地址怎样映射与换入",
+    "文件怎样组织与访问",
+    "设备怎样协作"
+  ],
+  "routes": [
+    [
+      "1.3",
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4"
+    ],
+    [
+      "3.1",
+      "3.2",
+      "4.2",
+      "5.1",
+      "5.3"
+    ]
+  ],
+  "title": "操作系统知识树",
+  "source": "2027 王道《操作系统》考研复习指导（用户自行提供）",
+  "pdf": "",
+  "chapters": [
+    {
+      "id": "ch1",
+      "title": "第1章 计算机系统概述",
+      "page": 12,
+      "sections": [
+        {
+          "id": "1.1",
+          "title": "操作系统的基本概念",
+          "page": 12,
+          "bookPage": 1,
+          "kind": "topic",
+          "chapter": 1,
+          "star": false,
+          "children": [
+            {
+              "id": "1.1.1",
+              "title": "操作系统的概念",
+              "page": 12,
+              "bookPage": 1,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.1.2",
+              "title": "操作系统的功能和目标",
+              "page": 13,
+              "bookPage": 2,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.1.3",
+              "title": "操作系统的特征",
+              "page": 14,
+              "bookPage": 3,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.1.4",
+              "title": "本节习题精选",
+              "page": 16,
+              "bookPage": 5,
+              "kind": "exercise",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.1.5",
+              "title": "答案与解析",
+              "page": 17,
+              "bookPage": 6,
+              "kind": "answer",
+              "chapter": 1,
+              "star": false
+            }
+          ],
+          "guide": [
+            "从资源管理者和用户接口两个视角认识操作系统。",
+            "用例子区分并发与并行、共享与互斥、虚拟与异步。",
+            "操作系统 OS 并发 并行 共享 虚拟 异步"
+          ],
+          "prereq": []
+        },
+        {
+          "id": "1.2",
+          "title": "操作系统发展历程",
+          "page": 18,
+          "bookPage": 7,
+          "kind": "topic",
+          "chapter": 1,
+          "star": false,
+          "children": [
+            {
+              "id": "1.2.1",
+              "title": "手工操作阶段（未配置操作系统）",
+              "page": 18,
+              "bookPage": 7,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.2.2",
+              "title": "批处理阶段（操作系统开始出现）",
+              "page": 18,
+              "bookPage": 7,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.2.3",
+              "title": "分时操作系统",
+              "page": 19,
+              "bookPage": 8,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.2.4",
+              "title": "实时操作系统",
+              "page": 19,
+              "bookPage": 8,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.2.5",
+              "title": "网络操作系统和分布式系统",
+              "page": 20,
+              "bookPage": 9,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.2.6",
+              "title": "微机操作系统",
+              "page": 20,
+              "bookPage": 9,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.2.7",
+              "title": "本节习题精选",
+              "page": 21,
+              "bookPage": 10,
+              "kind": "exercise",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.2.8",
+              "title": "答案与解析",
+              "page": 23,
+              "bookPage": 12,
+              "kind": "answer",
+              "chapter": 1,
+              "star": false
+            }
+          ],
+          "guide": [
+            "将发展历程与系统要解决的资源利用和响应问题对应。",
+            "比较批处理、分时与实时系统的目标和适用条件。",
+            "批处理 分时 实时 多道程序 分布式"
+          ],
+          "prereq": []
+        },
+        {
+          "id": "1.3",
+          "title": "操作系统的运行环境",
+          "page": 26,
+          "bookPage": 15,
+          "kind": "topic",
+          "chapter": 1,
+          "star": false,
+          "children": [
+            {
+              "id": "1.3.1",
+              "title": "操作系统内核",
+              "page": 26,
+              "bookPage": 15,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.3.2",
+              "title": "处理机的双重工作模式",
+              "page": 27,
+              "bookPage": 16,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.3.3",
+              "title": "中断和异常的概念",
+              "page": 27,
+              "bookPage": 16,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false,
+              "focus": "中断与异常",
+              "tip": "区分来自外部设备的异步事件与执行指令引起的同步异常；不同教材的术语层级需以原书约定为准。"
+            },
+            {
+              "id": "1.3.4",
+              "title": "系统调用",
+              "page": 28,
+              "bookPage": 17,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false,
+              "focus": "系统调用",
+              "tip": "用户程序通过受控入口请求内核服务；普通库函数可能封装系统调用，也可能完全在用户态完成。"
+            },
+            {
+              "id": "1.3.5",
+              "title": "本节习题精选",
+              "page": 30,
+              "bookPage": 19,
+              "kind": "exercise",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.3.6",
+              "title": "答案与解析",
+              "page": 33,
+              "bookPage": 22,
+              "kind": "answer",
+              "chapter": 1,
+              "star": false
+            }
+          ],
+          "guide": [
+            "用模式切换、中断异常与系统调用串起程序进入内核的过程。",
+            "画出一次系统调用的用户态与内核态切换，区别于普通函数调用。",
+            "内核 用户态 内核态 核心态 特权指令 中断 异常 陷入 系统调用"
+          ],
+          "prereq": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "1.4",
+          "title": "操作系统结构",
+          "page": 37,
+          "bookPage": 26,
+          "kind": "topic",
+          "chapter": 1,
+          "star": false,
+          "children": [
+            {
+              "id": "1.4.core",
+              "label": "1.4 操作系统结构（整节）",
+              "title": "操作系统结构",
+              "page": 37,
+              "bookPage": 26,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false,
+              "synthetic": true,
+              "tip": "解释宏内核、微内核与分层模块化结构的取舍。"
+            }
+          ],
+          "guide": [
+            "比较内核功能的组织方式与模块之间的交互。",
+            "解释宏内核、微内核与分层模块化结构的取舍。",
+            "宏内核 微内核 分层 模块化 外核"
+          ],
+          "prereq": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "1.5",
+          "title": "操作系统引导",
+          "page": 40,
+          "bookPage": 29,
+          "kind": "topic",
+          "chapter": 1,
+          "star": false,
+          "children": [
+            {
+              "id": "1.5.core",
+              "label": "1.5 操作系统引导（整节）",
+              "title": "操作系统引导",
+              "page": 40,
+              "bookPage": 29,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false,
+              "synthetic": true,
+              "tip": "按原书顺序画出引导链，指出各阶段负责加载什么。"
+            }
+          ],
+          "guide": [
+            "把开机引导看作从固件到内核逐步接管机器的过程。",
+            "按原书顺序画出引导链，指出各阶段负责加载什么。",
+            "启动 引导 boot BIOS 引导程序 内核"
+          ],
+          "prereq": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "1.6",
+          "title": "虚拟机",
+          "page": 41,
+          "bookPage": 30,
+          "kind": "topic",
+          "chapter": 1,
+          "star": false,
+          "children": [
+            {
+              "id": "1.6.1",
+              "title": "虚拟机的基本概念",
+              "page": 41,
+              "bookPage": 30,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.6.2",
+              "title": "本节习题精选",
+              "page": 42,
+              "bookPage": 31,
+              "kind": "exercise",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.6.3",
+              "title": "答案与解析",
+              "page": 44,
+              "bookPage": 33,
+              "kind": "answer",
+              "chapter": 1,
+              "star": false
+            }
+          ],
+          "guide": [
+            "理解通过虚拟化提供独立运行环境的思路。",
+            "比较虚拟机与普通进程，解释虚拟机监控程序的作用。",
+            "虚拟机 VMM hypervisor 虚拟化"
+          ],
+          "prereq": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "1.7",
+          "title": "本章疑难点",
+          "page": 46,
+          "bookPage": 35,
+          "kind": "summary",
+          "chapter": 1,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "title": "第2章 进程与线程",
+      "page": 48,
+      "sections": [
+        {
+          "id": "2.1",
+          "title": "进程与线程简介",
+          "page": 48,
+          "bookPage": 37,
+          "kind": "topic",
+          "chapter": 2,
+          "star": false,
+          "children": [
+            {
+              "id": "2.1.1",
+              "title": "进程的概念和特征",
+              "page": 49,
+              "bookPage": 38,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.1.2",
+              "title": "进程的组成",
+              "page": 49,
+              "bookPage": 38,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.1.3",
+              "title": "进程的内存映像",
+              "page": 51,
+              "bookPage": 40,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.1.4",
+              "title": "进程的状态与转换",
+              "page": 52,
+              "bookPage": 41,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false,
+              "focus": "状态转换",
+              "tip": "运行因等待事件转为阻塞，事件完成后转为就绪；就绪进程获调度才能运行。"
+            },
+            {
+              "id": "2.1.5",
+              "title": "进程控制",
+              "page": 53,
+              "bookPage": 42,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.1.6",
+              "title": "进程的通信",
+              "page": 54,
+              "bookPage": 43,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.1.7",
+              "title": "线程和多线程模型",
+              "page": 56,
+              "bookPage": 45,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false,
+              "focus": "进程与线程",
+              "tip": "同一进程线程共享地址空间和多数进程资源，但各有寄存器上下文与栈；调度单位取决于线程实现。"
+            },
+            {
+              "id": "2.1.8",
+              "title": "本节小结",
+              "page": 61,
+              "bookPage": 50,
+              "kind": "recap",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.1.9",
+              "title": "本节习题精选",
+              "page": 62,
+              "bookPage": 51,
+              "kind": "exercise",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.1.10",
+              "title": "答案与解析",
+              "page": 69,
+              "bookPage": 58,
+              "kind": "answer",
+              "chapter": 2,
+              "star": false
+            }
+          ],
+          "guide": [
+            "以 PCB、地址空间和执行状态区分程序、进程与线程。",
+            "画出进程状态转换，并比较线程共享资源与独有资源。",
+            "PCB 进程 线程 就绪 运行 阻塞 IPC 用户级 内核级"
+          ],
+          "prereq": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "2.2",
+          "title": "CPU调度",
+          "page": 77,
+          "bookPage": 66,
+          "kind": "topic",
+          "chapter": 2,
+          "star": false,
+          "children": [
+            {
+              "id": "2.2.1",
+              "title": "调度的概念",
+              "page": 77,
+              "bookPage": 66,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.2.2",
+              "title": "进程调度",
+              "page": 78,
+              "bookPage": 67,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.2.3",
+              "title": "调度的目标",
+              "page": 81,
+              "bookPage": 70,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.2.4",
+              "title": "进程切换",
+              "page": 81,
+              "bookPage": 70,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.2.5",
+              "title": "CPU调度算法",
+              "page": 82,
+              "bookPage": 71,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false,
+              "focus": "调度计算",
+              "tip": "周转时间=完成−到达，带权周转=周转/服务；抢占算法需在新进程到达等关键时刻重新比较。"
+            },
+            {
+              "id": "2.2.6",
+              "title": "多处理机调度",
+              "page": 88,
+              "bookPage": 77,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.2.7",
+              "title": "本节小结",
+              "page": 89,
+              "bookPage": 78,
+              "kind": "recap",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.2.8",
+              "title": "本节习题精选",
+              "page": 89,
+              "bookPage": 78,
+              "kind": "exercise",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.2.9",
+              "title": "答案与解析",
+              "page": 98,
+              "bookPage": 87,
+              "kind": "answer",
+              "chapter": 2,
+              "star": false
+            }
+          ],
+          "guide": [
+            "先明确调度发生的时机和目标，再手算各种算法。",
+            "画出到达时间已知的一组进程的甘特图，计算周转、带权周转与响应时间。",
+            "CPU调度 FCFS SJF SRTF RR 优先级 多级反馈队列 周转时间"
+          ],
+          "prereq": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "2.3",
+          "title": "同步与互斥",
+          "page": 110,
+          "bookPage": 99,
+          "kind": "topic",
+          "chapter": 2,
+          "star": false,
+          "children": [
+            {
+              "id": "2.3.1",
+              "title": "同步与互斥的基本概念",
+              "page": 110,
+              "bookPage": 99,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.3.2",
+              "title": "实现临界区互斥的基本方法",
+              "page": 111,
+              "bookPage": 100,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false,
+              "focus": "临界区",
+              "tip": "检查互斥、进展与有限等待等要求；不能只凭某次交错运行没出错就断定算法正确。"
+            },
+            {
+              "id": "2.3.3",
+              "title": "互斥锁",
+              "page": 114,
+              "bookPage": 103,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.3.4",
+              "title": "信号量",
+              "page": 115,
+              "bookPage": 104,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false,
+              "focus": "信号量",
+              "tip": "明确每个信号量代表资源数还是先后约束；区分阻塞式信号量与忙等实现。"
+            },
+            {
+              "id": "2.3.5",
+              "title": "经典同步问题",
+              "page": 118,
+              "bookPage": 107,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false,
+              "focus": "经典同步问题",
+              "tip": "先列共享资源、互斥关系和先后关系，再设置初值；不要在持有互斥锁时等待本应由对方产生的资源。"
+            },
+            {
+              "id": "2.3.6",
+              "title": "管程",
+              "page": 123,
+              "bookPage": 112,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false,
+              "focus": "管程",
+              "tip": "管程将共享数据与操作封装，条件变量用于等待条件；条件变量与计数信号量不能直接等同。"
+            },
+            {
+              "id": "2.3.7",
+              "title": "本节小结",
+              "page": 125,
+              "bookPage": 114,
+              "kind": "recap",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.3.8",
+              "title": "本节习题精选",
+              "page": 125,
+              "bookPage": 114,
+              "kind": "exercise",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.3.9",
+              "title": "答案与解析",
+              "page": 138,
+              "bookPage": 127,
+              "kind": "answer",
+              "chapter": 2,
+              "star": false
+            }
+          ],
+          "guide": [
+            "以共享数据的不变条件为中心设计互斥与同步。",
+            "为生产者消费者写出 P/V 操作，解释信号量初值和操作顺序。",
+            "临界区 互斥锁 信号量 PV semaphore 管程 生产者消费者 读者写者 哲学家"
+          ],
+          "prereq": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "2.4",
+          "title": "死锁",
+          "page": 160,
+          "bookPage": 149,
+          "kind": "topic",
+          "chapter": 2,
+          "star": false,
+          "children": [
+            {
+              "id": "2.4.1",
+              "title": "死锁的概念",
+              "page": 161,
+              "bookPage": 150,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.4.2",
+              "title": "死锁预防",
+              "page": 163,
+              "bookPage": 152,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.4.3",
+              "title": "死锁避免",
+              "page": 164,
+              "bookPage": 153,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false,
+              "focus": "银行家算法",
+              "tip": "Need=Max−Allocation；试分配后逐步找 Need≤Work 的进程并释放其 Allocation。不安全不等于已经死锁。"
+            },
+            {
+              "id": "2.4.4",
+              "title": "死锁检测与解除",
+              "page": 168,
+              "bookPage": 157,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false,
+              "focus": "死锁检测",
+              "tip": "多实例资源不能仅凭存在环断定死锁；按书中的资源分配图简化或检测算法判断。"
+            },
+            {
+              "id": "2.4.5",
+              "title": "本节小结",
+              "page": 169,
+              "bookPage": 158,
+              "kind": "recap",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.4.6",
+              "title": "本节习题精选",
+              "page": 169,
+              "bookPage": 158,
+              "kind": "exercise",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.4.7",
+              "title": "答案与解析",
+              "page": 176,
+              "bookPage": 165,
+              "kind": "answer",
+              "chapter": 2,
+              "star": false
+            }
+          ],
+          "guide": [
+            "按必要条件、预防、避免、检测和解除组织死锁知识。",
+            "手算银行家安全性检查，区分不安全状态与死锁状态。",
+            "死锁 四个必要条件 银行家 安全序列 资源分配图"
+          ],
+          "prereq": [
+            "2.3"
+          ]
+        },
+        {
+          "id": "2.5",
+          "title": "本章疑难点",
+          "page": 186,
+          "bookPage": 175,
+          "kind": "summary",
+          "chapter": 2,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "title": "第3章 内存管理",
+      "page": 187,
+      "sections": [
+        {
+          "id": "3.1",
+          "title": "内存管理概念",
+          "page": 187,
+          "bookPage": 176,
+          "kind": "topic",
+          "chapter": 3,
+          "star": false,
+          "children": [
+            {
+              "id": "3.1.1",
+              "title": "内存管理的基本原理和要求",
+              "page": 187,
+              "bookPage": 176,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.1.2",
+              "title": "连续分配管理方式",
+              "page": 191,
+              "bookPage": 180,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.1.3",
+              "title": "基本分页存储管理",
+              "page": 194,
+              "bookPage": 183,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "分页地址转换",
+              "tip": "页号查页表，页内偏移保持不变；先确定按字节还是按字编址，再求页号位数与偏移位数。"
+            },
+            {
+              "id": "3.1.4",
+              "title": "基本分段存储管理",
+              "page": 198,
+              "bookPage": 187,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "分段地址转换",
+              "tip": "段号查段表，段内偏移须小于段长；通过基址加偏移得到物理地址。"
+            },
+            {
+              "id": "3.1.5",
+              "title": "段页式存储管理",
+              "page": 201,
+              "bookPage": 190,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.1.6",
+              "title": "本节小结",
+              "page": 202,
+              "bookPage": 191,
+              "kind": "recap",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.1.7",
+              "title": "本节习题精选",
+              "page": 202,
+              "bookPage": 191,
+              "kind": "exercise",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.1.8",
+              "title": "答案与解析",
+              "page": 211,
+              "bookPage": 200,
+              "kind": "answer",
+              "chapter": 3,
+              "star": false
+            }
+          ],
+          "guide": [
+            "从装入链接到地址转换，比较连续、分页与分段管理。",
+            "拆分逻辑地址，查页表或段表求物理地址，并检查越界。",
+            "重定位 链接 装入 分页 分段 段页式 页表 TLB 内部碎片 外部碎片"
+          ],
+          "prereq": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "3.2",
+          "title": "虚拟内存管理",
+          "page": 223,
+          "bookPage": 212,
+          "kind": "topic",
+          "chapter": 3,
+          "star": false,
+          "children": [
+            {
+              "id": "3.2.1",
+              "title": "虚拟内存的基本概念",
+              "page": 223,
+              "bookPage": 212,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.2.2",
+              "title": "请求分页管理方式",
+              "page": 224,
+              "bookPage": 213,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "请求分页",
+              "tip": "区分 TLB 未命中与缺页：前者可在页已驻留时发生，后者需要操作系统处理并可能发起磁盘 I/O。"
+            },
+            {
+              "id": "3.2.3",
+              "title": "页框分配",
+              "page": 226,
+              "bookPage": 215,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.2.4",
+              "title": "页面置换算法",
+              "page": 228,
+              "bookPage": 217,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "页面置换",
+              "tip": "逐次记录驻留集合与访问次序；FIFO 可能出现 Belady 异常，LRU 按最近使用时间而非装入时间淘汰。"
+            },
+            {
+              "id": "3.2.5",
+              "title": "抖动和工作集",
+              "page": 231,
+              "bookPage": 220,
+              "kind": "topic",
+              "chapter": 3,
+              "star": true,
+              "focus": "工作集与抖动",
+              "tip": "工作集随时间窗口变化；过多进程争用不足页框会使缺页频繁，吞吐量不一定随并发度持续增加。"
+            },
+            {
+              "id": "3.2.6",
+              "title": "页框回收",
+              "page": 232,
+              "bookPage": 221,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.2.7",
+              "title": "内存映射文件",
+              "page": 233,
+              "bookPage": 222,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.2.8",
+              "title": "虚拟存储器性能影响因素",
+              "page": 234,
+              "bookPage": 223,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.2.9",
+              "title": "地址翻译的示例",
+              "page": 234,
+              "bookPage": 223,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "访存时间",
+              "tip": "先列出 TLB、页表、数据和缺页处理各路径，再按概率加权；缺页服务时间是否已含重启访问要看题设。"
+            },
+            {
+              "id": "3.2.10",
+              "title": "本节小结",
+              "page": 236,
+              "bookPage": 225,
+              "kind": "recap",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.2.11",
+              "title": "本节习题精选",
+              "page": 237,
+              "bookPage": 226,
+              "kind": "exercise",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.2.12",
+              "title": "答案与解析",
+              "page": 248,
+              "bookPage": 237,
+              "kind": "answer",
+              "chapter": 3,
+              "star": false
+            }
+          ],
+          "guide": [
+            "将局部性、按需调页和页面置换放入完整的访存过程。",
+            "模拟页面访问序列，记录缺页、置换和 TLB 命中，计算有效访问时间。",
+            "虚拟内存 缺页 OPT FIFO LRU CLOCK 工作集 抖动 页面置换"
+          ],
+          "prereq": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "3.3",
+          "title": "本章疑难点",
+          "page": 261,
+          "bookPage": 250,
+          "kind": "summary",
+          "chapter": 3,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "title": "第4章 文件管理",
+      "page": 262,
+      "sections": [
+        {
+          "id": "4.1",
+          "title": "文件系统基础",
+          "page": 262,
+          "bookPage": 251,
+          "kind": "topic",
+          "chapter": 4,
+          "star": false,
+          "children": [
+            {
+              "id": "4.1.1",
+              "title": "文件的基本概念",
+              "page": 262,
+              "bookPage": 251,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.1.2",
+              "title": "文件系统结构",
+              "page": 264,
+              "bookPage": 253,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.1.3",
+              "title": "文件的逻辑结构",
+              "page": 264,
+              "bookPage": 253,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.1.4",
+              "title": "本节小结",
+              "page": 266,
+              "bookPage": 255,
+              "kind": "recap",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.1.5",
+              "title": "本节习题精选",
+              "page": 267,
+              "bookPage": 256,
+              "kind": "exercise",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.1.6",
+              "title": "答案与解析",
+              "page": 267,
+              "bookPage": 256,
+              "kind": "answer",
+              "chapter": 4,
+              "star": false
+            }
+          ],
+          "guide": [
+            "先看文件的抽象，再区分逻辑结构与系统组织。",
+            "说明有结构和无结构文件的差别，区分文件逻辑结构与物理存放方式。",
+            "文件 记录 逻辑结构 文件系统"
+          ],
+          "prereq": []
+        },
+        {
+          "id": "4.2",
+          "title": "目录与文件",
+          "page": 268,
+          "bookPage": 257,
+          "kind": "topic",
+          "chapter": 4,
+          "star": false,
+          "children": [
+            {
+              "id": "4.2.1",
+              "title": "目录的基本概念",
+              "page": 268,
+              "bookPage": 257,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.2.2",
+              "title": "文件控制块和索引节点",
+              "page": 268,
+              "bookPage": 257,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false,
+              "focus": "FCB 与 inode",
+              "tip": "目录项负责名称到控制信息的联系；索引结点描述文件元数据，不等同于文件数据块。"
+            },
+            {
+              "id": "4.2.3",
+              "title": "目录结构",
+              "page": 269,
+              "bookPage": 258,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.2.4",
+              "title": "目录的操作",
+              "page": 271,
+              "bookPage": 260,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.2.5",
+              "title": "目录实现",
+              "page": 272,
+              "bookPage": 261,
+              "kind": "topic",
+              "chapter": 4,
+              "star": true
+            },
+            {
+              "id": "4.2.6",
+              "title": "文件的物理结构",
+              "page": 272,
+              "bookPage": 261,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false,
+              "focus": "物理分配",
+              "tip": "按块大小把字节偏移转成块号；多级索引题分别统计索引块与数据块，是否命中缓存依题设。"
+            },
+            {
+              "id": "4.2.7",
+              "title": "文件的操作",
+              "page": 277,
+              "bookPage": 266,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.2.8",
+              "title": "文件共享",
+              "page": 279,
+              "bookPage": 268,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false,
+              "focus": "文件共享",
+              "tip": "硬链接共享同一文件索引信息；符号链接保存路径，删除、跨文件系统及计数行为需分清。"
+            },
+            {
+              "id": "4.2.9",
+              "title": "文件保护",
+              "page": 280,
+              "bookPage": 269,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.2.10",
+              "title": "本节小结",
+              "page": 282,
+              "bookPage": 271,
+              "kind": "recap",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.2.11",
+              "title": "本节习题精选",
+              "page": 282,
+              "bookPage": 271,
+              "kind": "exercise",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.2.12",
+              "title": "答案与解析",
+              "page": 293,
+              "bookPage": 282,
+              "kind": "answer",
+              "chapter": 4,
+              "star": false
+            }
+          ],
+          "guide": [
+            "用路径查找、打开、读写、关闭串起目录与文件。",
+            "比较连续、链接和索引分配，计算访问指定偏移需要的磁盘块。",
+            "FCB inode 索引节点 目录 硬链接 软链接 连续分配 链接分配 索引分配 文件保护"
+          ],
+          "prereq": [
+            "4.1"
+          ]
+        },
+        {
+          "id": "4.3",
+          "title": "文件系统",
+          "page": 305,
+          "bookPage": 294,
+          "kind": "topic",
+          "chapter": 4,
+          "star": false,
+          "children": [
+            {
+              "id": "4.3.1",
+              "title": "文件系统布局",
+              "page": 305,
+              "bookPage": 294,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.3.2",
+              "title": "文件存储空间管理",
+              "page": 306,
+              "bookPage": 295,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false,
+              "focus": "位示图",
+              "tip": "先确认一个位代表哪个块，再计算所需位数及字节数；块号、字号、位号的起始约定要一致。"
+            },
+            {
+              "id": "4.3.3",
+              "title": "虚拟文件系统",
+              "page": 309,
+              "bookPage": 298,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.3.4",
+              "title": "文件系统挂载",
+              "page": 310,
+              "bookPage": 299,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.3.5",
+              "title": "本节小结",
+              "page": 311,
+              "bookPage": 300,
+              "kind": "recap",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.3.6",
+              "title": "本节习题精选",
+              "page": 311,
+              "bookPage": 300,
+              "kind": "exercise",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.3.7",
+              "title": "答案与解析",
+              "page": 313,
+              "bookPage": 302,
+              "kind": "answer",
+              "chapter": 4,
+              "star": false
+            }
+          ],
+          "guide": [
+            "从磁盘布局和空闲空间管理理解文件系统落地。",
+            "按位示图管理空闲块，解释挂载与虚拟文件系统的作用。",
+            "位示图 成组链接 空闲空间 VFS 挂载 超级块"
+          ],
+          "prereq": [
+            "4.2"
+          ]
+        },
+        {
+          "id": "4.4",
+          "title": "本章疑难点",
+          "page": 315,
+          "bookPage": 304,
+          "kind": "summary",
+          "chapter": 4,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "title": "第5章 输入/输出管理",
+      "page": 316,
+      "sections": [
+        {
+          "id": "5.1",
+          "title": "I/O管理概述",
+          "page": 316,
+          "bookPage": 305,
+          "kind": "topic",
+          "chapter": 5,
+          "star": false,
+          "children": [
+            {
+              "id": "5.1.1",
+              "title": "I/O设备",
+              "page": 316,
+              "bookPage": 305,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.1.2",
+              "title": "I/O控制方式",
+              "page": 319,
+              "bookPage": 308,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false,
+              "focus": "I/O 控制方式",
+              "tip": "DMA 通常由控制器搬运数据块，CPU 仍需初始化和处理结束通知；不能把低 CPU 参与理解为完全不参与。"
+            },
+            {
+              "id": "5.1.3",
+              "title": "I/O软件层次结构",
+              "page": 321,
+              "bookPage": 310,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.1.4",
+              "title": "应用程序I/O接口",
+              "page": 324,
+              "bookPage": 313,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.1.5",
+              "title": "本节小结",
+              "page": 325,
+              "bookPage": 314,
+              "kind": "recap",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.1.6",
+              "title": "本节习题精选",
+              "page": 325,
+              "bookPage": 314,
+              "kind": "exercise",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.1.7",
+              "title": "答案与解析",
+              "page": 328,
+              "bookPage": 317,
+              "kind": "answer",
+              "chapter": 5,
+              "star": false
+            }
+          ],
+          "guide": [
+            "沿应用到硬件的路径理解 I/O 分层与控制方式。",
+            "比较轮询、中断和 DMA 中 CPU 参与的时机及数据路径。",
+            "I/O 轮询 中断 DMA 设备控制器 驱动程序 软件分层"
+          ],
+          "prereq": [
+            "1.3"
+          ]
+        },
+        {
+          "id": "5.2",
+          "title": "设备独立性软件",
+          "page": 331,
+          "bookPage": 320,
+          "kind": "topic",
+          "chapter": 5,
+          "star": false,
+          "children": [
+            {
+              "id": "5.2.1",
+              "title": "设备独立性软件",
+              "page": 331,
+              "bookPage": 320,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.2.2",
+              "title": "高速缓存与缓冲区",
+              "page": 331,
+              "bookPage": 320,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.2.3",
+              "title": "设备分配与回收",
+              "page": 335,
+              "bookPage": 324,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.2.4",
+              "title": "SPOOLing技术（假脱机技术）",
+              "page": 337,
+              "bookPage": 326,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false,
+              "focus": "SPOOLing",
+              "tip": "通过磁盘缓冲与后台服务把独占设备虚拟成可共享的服务；设备本身的物理独占特性并未消失。"
+            },
+            {
+              "id": "5.2.5",
+              "title": "设备驱动程序接口",
+              "page": 338,
+              "bookPage": 327,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.2.6",
+              "title": "I/O操作举例",
+              "page": 339,
+              "bookPage": 328,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.2.7",
+              "title": "本节小结",
+              "page": 340,
+              "bookPage": 329,
+              "kind": "recap",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.2.8",
+              "title": "本节习题精选",
+              "page": 340,
+              "bookPage": 329,
+              "kind": "exercise",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.2.9",
+              "title": "答案与解析",
+              "page": 345,
+              "bookPage": 334,
+              "kind": "answer",
+              "chapter": 5,
+              "star": false
+            }
+          ],
+          "guide": [
+            "由设备无关性理解缓冲、分配、驱动与假脱机。",
+            "画出一次打印请求的 SPOOLing 流程，并比较单缓冲、双缓冲与循环缓冲。",
+            "设备独立性 缓冲 缓存 双缓冲 SPOOLing 假脱机 设备分配"
+          ],
+          "prereq": [
+            "5.1",
+            "2.3"
+          ]
+        },
+        {
+          "id": "5.3",
+          "title": "磁盘和固态硬盘",
+          "page": 351,
+          "bookPage": 340,
+          "kind": "topic",
+          "chapter": 5,
+          "star": false,
+          "children": [
+            {
+              "id": "5.3.1",
+              "title": "磁盘",
+              "page": 351,
+              "bookPage": 340,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.3.2",
+              "title": "磁盘的管理",
+              "page": 352,
+              "bookPage": 341,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.3.3",
+              "title": "磁盘调度算法",
+              "page": 353,
+              "bookPage": 342,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false,
+              "focus": "磁盘调度",
+              "tip": "SCAN 通常扫到端点再返回，LOOK 只到最远请求；循环算法的返回距离是否计入按题设执行。"
+            },
+            {
+              "id": "5.3.4",
+              "title": "固态硬盘",
+              "page": 357,
+              "bookPage": 346,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.3.5",
+              "title": "本节小结",
+              "page": 358,
+              "bookPage": 347,
+              "kind": "recap",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.3.6",
+              "title": "本节习题精选",
+              "page": 359,
+              "bookPage": 348,
+              "kind": "exercise",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.3.7",
+              "title": "答案与解析",
+              "page": 363,
+              "bookPage": 352,
+              "kind": "answer",
+              "chapter": 5,
+              "star": false
+            }
+          ],
+          "guide": [
+            "把物理介质特性与请求调度策略联系起来。",
+            "按指定起点和方向模拟磁盘调度，计算磁头移动距离。",
+            "磁盘 SSD FCFS SSTF SCAN C-SCAN LOOK C-LOOK 寻道 闪存 磨损均衡"
+          ],
+          "prereq": [
+            "5.1"
+          ]
+        },
+        {
+          "id": "5.4",
+          "title": "本章疑难点",
+          "page": 370,
+          "bookPage": 359,
+          "kind": "summary",
+          "chapter": 5,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-03"
+}

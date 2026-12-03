@@ -1,0 +1,2227 @@
+{
+  "subject": "计算机组成原理",
+  "slug": "computer-organization",
+  "english": "COMPUTER ORGANIZATION",
+  "offset": 11,
+  "pages": 339,
+  "chapterDescriptions": [
+    "系统层次与性能",
+    "数据怎样表示与运算",
+    "数据怎样存储与访问",
+    "机器怎样理解指令",
+    "CPU 怎样执行程序",
+    "部件怎样传送信息",
+    "设备怎样交换数据"
+  ],
+  "routes": [
+    [
+      "1.3",
+      "2.1",
+      "2.2",
+      "2.3"
+    ],
+    [
+      "3.5",
+      "3.6",
+      "4.2",
+      "5.3",
+      "5.6",
+      "7.3"
+    ]
+  ],
+  "title": "计算机组成原理知识树",
+  "source": "2027 王道《计算机组成原理》考研复习指导（用户自行提供）",
+  "pdf": "",
+  "chapters": [
+    {
+      "id": "ch1",
+      "title": "第1章 计算机系统概述",
+      "page": 12,
+      "sections": [
+        {
+          "id": "1.1",
+          "title": "计算机发展历程",
+          "page": 12,
+          "bookPage": 1,
+          "kind": "topic",
+          "chapter": 1,
+          "star": false,
+          "children": [
+            {
+              "id": "1.1.1",
+              "title": "计算机硬件的发展",
+              "page": 12,
+              "bookPage": 1,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.1.2",
+              "title": "计算机软件的发展",
+              "page": 13,
+              "bookPage": 2,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            }
+          ],
+          "guide": [
+            "从元件、软件与体系结构演变认识计算机的发展。",
+            "把硬件代际与软件发展分开整理，避免只按年代孤立记忆。",
+            "电子管 晶体管 集成电路 软件发展"
+          ],
+          "prereq": []
+        },
+        {
+          "id": "1.2",
+          "title": "计算机系统层次结构",
+          "page": 13,
+          "bookPage": 2,
+          "kind": "topic",
+          "chapter": 1,
+          "star": false,
+          "children": [
+            {
+              "id": "1.2.1",
+              "title": "计算机系统的组成",
+              "page": 13,
+              "bookPage": 2,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.2.2",
+              "title": "计算机硬件",
+              "page": 14,
+              "bookPage": 3,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.2.3",
+              "title": "计算机软件",
+              "page": 15,
+              "bookPage": 4,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.2.4",
+              "title": "计算机系统的层次结构",
+              "page": 15,
+              "bookPage": 4,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.2.5",
+              "title": "计算机系统的不同用户",
+              "page": 17,
+              "bookPage": 6,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.2.6",
+              "title": "计算机系统的工作原理",
+              "page": 18,
+              "bookPage": 7,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.2.7",
+              "title": "本节习题精选",
+              "page": 19,
+              "bookPage": 8,
+              "kind": "exercise",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.2.8",
+              "title": "答案与解析",
+              "page": 20,
+              "bookPage": 9,
+              "kind": "answer",
+              "chapter": 1,
+              "star": false
+            }
+          ],
+          "guide": [
+            "以存储程序思想串起硬件部件、软件层次与指令执行。",
+            "画出一条高级语言语句从翻译到执行的路径。",
+            "冯诺依曼 存储程序 软硬件 编译 汇编 解释"
+          ],
+          "prereq": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "1.3",
+          "title": "计算机的性能指标",
+          "page": 22,
+          "bookPage": 11,
+          "kind": "topic",
+          "chapter": 1,
+          "star": false,
+          "children": [
+            {
+              "id": "1.3.1",
+              "title": "计算机的主要性能指标",
+              "page": 22,
+              "bookPage": 11,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false,
+              "focus": "CPU 执行时间",
+              "tip": "CPU 时间=指令条数×平均 CPI×时钟周期；平均 CPI 按各类指令数量占比加权。"
+            },
+            {
+              "id": "1.3.2",
+              "title": "本节习题精选",
+              "page": 24,
+              "bookPage": 13,
+              "kind": "exercise",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.3.3",
+              "title": "答案与解析",
+              "page": 26,
+              "bookPage": 15,
+              "kind": "answer",
+              "chapter": 1,
+              "star": false
+            }
+          ],
+          "guide": [
+            "将指令数、CPI 与时钟周期联系到执行时间。",
+            "按指令类型加权计算 CPI，并解释主频提高为何不必然同比提速。",
+            "CPU时间 CPI IPC 主频 时钟周期 MIPS FLOPS"
+          ],
+          "prereq": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "1.4",
+          "title": "本章小结",
+          "page": 29,
+          "bookPage": 18,
+          "kind": "summary",
+          "chapter": 1,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        },
+        {
+          "id": "1.5",
+          "title": "常见问题和易混淆知识点",
+          "page": 29,
+          "bookPage": 18,
+          "kind": "summary",
+          "chapter": 1,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "title": "第2章 数据的表示和运算",
+      "page": 31,
+      "sections": [
+        {
+          "id": "2.1",
+          "title": "数制与编码",
+          "page": 31,
+          "bookPage": 20,
+          "kind": "topic",
+          "chapter": 2,
+          "star": false,
+          "children": [
+            {
+              "id": "2.1.1",
+              "title": "进位计数制及其相互转换",
+              "page": 31,
+              "bookPage": 20,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.1.2",
+              "title": "定点数的编码表示",
+              "page": 33,
+              "bookPage": 22,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false,
+              "focus": "补码范围",
+              "tip": "n 位补码范围为 −2^(n−1) 到 2^(n−1)−1；相同位串按无符号与有符号解释可能不同。"
+            },
+            {
+              "id": "2.1.3",
+              "title": "整数的表示",
+              "page": 36,
+              "bookPage": 25,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.1.4",
+              "title": "C语言中的整数类型及类型转换",
+              "page": 36,
+              "bookPage": 25,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false,
+              "focus": "类型转换",
+              "tip": "先看是否改变位宽，再看符号解释；扩展、截断和有无符号转换不能只按十进制数值想当然判断。"
+            },
+            {
+              "id": "2.1.5",
+              "title": "本节习题精选",
+              "page": 38,
+              "bookPage": 27,
+              "kind": "exercise",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.1.6",
+              "title": "答案与解析",
+              "page": 40,
+              "bookPage": 29,
+              "kind": "answer",
+              "chapter": 2,
+              "star": false
+            }
+          ],
+          "guide": [
+            "先确定位宽、符号与编码，再解释同一位串的数值。",
+            "在不同进制、原码、补码与无符号数间转换，并分析类型转换。",
+            "原码 反码 补码 移码 有符号 无符号 截断 扩展"
+          ],
+          "prereq": []
+        },
+        {
+          "id": "2.2",
+          "title": "运算方法和运算电路",
+          "page": 43,
+          "bookPage": 32,
+          "kind": "topic",
+          "chapter": 2,
+          "star": false,
+          "children": [
+            {
+              "id": "2.2.1",
+              "title": "基本运算部件",
+              "page": 43,
+              "bookPage": 32,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.2.2",
+              "title": "定点数的移位运算",
+              "page": 46,
+              "bookPage": 35,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.2.3",
+              "title": "定点数的加减运算",
+              "page": 46,
+              "bookPage": 35,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false,
+              "focus": "进位与溢出",
+              "tip": "无符号溢出与最高位进位相关；补码有符号加法中同号相加结果异号表示溢出，二者判断不可混用。"
+            },
+            {
+              "id": "2.2.4",
+              "title": "定点数的乘除运算",
+              "page": 50,
+              "bookPage": 39,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.2.5",
+              "title": "本节习题精选",
+              "page": 55,
+              "bookPage": 44,
+              "kind": "exercise",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.2.6",
+              "title": "答案与解析",
+              "page": 59,
+              "bookPage": 48,
+              "kind": "answer",
+              "chapter": 2,
+              "star": false
+            }
+          ],
+          "guide": [
+            "把逻辑电路与定点运算步骤联系起来。",
+            "手算加减、移位与乘除，区分进位和有符号溢出。",
+            "ALU 加法器 进位 溢出 移位 Booth 乘除"
+          ],
+          "prereq": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "2.3",
+          "title": "浮点数的表示与运算",
+          "page": 64,
+          "bookPage": 53,
+          "kind": "topic",
+          "chapter": 2,
+          "star": false,
+          "children": [
+            {
+              "id": "2.3.1",
+              "title": "IEEE754标准的浮点数",
+              "page": 65,
+              "bookPage": 54,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false,
+              "focus": "IEEE 754",
+              "tip": "先区分规格化、非规格化、零、无穷和 NaN；非规格化数的有效位与阶码解释不同于规格化数。"
+            },
+            {
+              "id": "2.3.2",
+              "title": "浮点数的加减运算",
+              "page": 67,
+              "bookPage": 56,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false,
+              "focus": "浮点运算",
+              "tip": "按对阶、尾数运算、规格化、舍入、判溢出推进；对阶右移会丢失精度，保留位依据题设。"
+            },
+            {
+              "id": "2.3.3",
+              "title": "C语言中的浮点数类型",
+              "page": 69,
+              "bookPage": 58,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.3.4",
+              "title": "数据的宽度和存储",
+              "page": 70,
+              "bookPage": 59,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false,
+              "focus": "宽度与字节序",
+              "tip": "字节序决定多字节数据的地址排列，不改变每个字节内部位的权重；对齐与填充需看题设。"
+            },
+            {
+              "id": "2.3.5",
+              "title": "本节习题精选",
+              "page": 72,
+              "bookPage": 61,
+              "kind": "exercise",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.3.6",
+              "title": "答案与解析",
+              "page": 77,
+              "bookPage": 66,
+              "kind": "answer",
+              "chapter": 2,
+              "star": false
+            }
+          ],
+          "guide": [
+            "由符号、阶码和尾数解释浮点范围与精度。",
+            "编码和解码 IEEE 754 单精度数，并模拟对阶、尾数运算和规格化。",
+            "IEEE754 浮点 阶码 尾数 隐藏位 对阶 舍入 大端 小端"
+          ],
+          "prereq": [
+            "2.1",
+            "2.2"
+          ]
+        },
+        {
+          "id": "2.4",
+          "title": "本章小结",
+          "page": 86,
+          "bookPage": 75,
+          "kind": "summary",
+          "chapter": 2,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        },
+        {
+          "id": "2.5",
+          "title": "常见问题和易混淆知识点",
+          "page": 86,
+          "bookPage": 75,
+          "kind": "summary",
+          "chapter": 2,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "title": "第3章 存储系统",
+      "page": 88,
+      "sections": [
+        {
+          "id": "3.1",
+          "title": "存储器概述",
+          "page": 88,
+          "bookPage": 77,
+          "kind": "topic",
+          "chapter": 3,
+          "star": false,
+          "children": [
+            {
+              "id": "3.1.1",
+              "title": "存储器的分类",
+              "page": 88,
+              "bookPage": 77,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.1.2",
+              "title": "主存储器的组成和基本操作",
+              "page": 89,
+              "bookPage": 78,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.1.3",
+              "title": "存储器的层次化结构",
+              "page": 90,
+              "bookPage": 79,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.1.4",
+              "title": "存储器的主要性能指标",
+              "page": 90,
+              "bookPage": 79,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.1.5",
+              "title": "本节习题精选",
+              "page": 91,
+              "bookPage": 80,
+              "kind": "exercise",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.1.6",
+              "title": "答案与解析",
+              "page": 92,
+              "bookPage": 81,
+              "kind": "answer",
+              "chapter": 3,
+              "star": false
+            }
+          ],
+          "guide": [
+            "用容量、速度和成本理解存储层次与局部性。",
+            "区分存储周期与存取时间，画出寄存器、Cache、主存、辅存层次。",
+            "存储层次 存取周期 带宽 局部性"
+          ],
+          "prereq": []
+        },
+        {
+          "id": "3.2",
+          "title": "主存储器",
+          "page": 93,
+          "bookPage": 82,
+          "kind": "topic",
+          "chapter": 3,
+          "star": false,
+          "children": [
+            {
+              "id": "3.2.1",
+              "title": "半导体随机存取存储器",
+              "page": 93,
+              "bookPage": 82,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.2.2",
+              "title": "非易失性存储器",
+              "page": 96,
+              "bookPage": 85,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.2.3",
+              "title": "多模块存储器",
+              "page": 96,
+              "bookPage": 85,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "交叉存储",
+              "tip": "先区分高位与低位交叉，明确模块数、模块存取周期与总线传送周期，再判断能否连续供数。"
+            },
+            {
+              "id": "3.2.4",
+              "title": "本节习题精选",
+              "page": 98,
+              "bookPage": 87,
+              "kind": "exercise",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.2.5",
+              "title": "答案与解析",
+              "page": 103,
+              "bookPage": 92,
+              "kind": "answer",
+              "chapter": 3,
+              "star": false
+            }
+          ],
+          "guide": [
+            "按存储介质、刷新方式与并行组织理解主存。",
+            "比较 SRAM 与 DRAM，并计算多模块交叉存储的带宽。",
+            "SRAM DRAM ROM 刷新 交叉存储 多模块"
+          ],
+          "prereq": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "3.3",
+          "title": "主存储器与CPU的连接",
+          "page": 108,
+          "bookPage": 97,
+          "kind": "topic",
+          "chapter": 3,
+          "star": false,
+          "children": [
+            {
+              "id": "3.3.1",
+              "title": "连接原理",
+              "page": 108,
+              "bookPage": 97,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.3.2",
+              "title": "主存容量的扩展",
+              "page": 108,
+              "bookPage": 97,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "容量扩展",
+              "tip": "所需芯片数由总容量与芯片容量决定；位扩展并联数据位，字扩展需利用高位地址片选。"
+            },
+            {
+              "id": "3.3.3",
+              "title": "本节习题精选",
+              "page": 110,
+              "bookPage": 99,
+              "kind": "exercise",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.3.4",
+              "title": "答案与解析",
+              "page": 111,
+              "bookPage": 100,
+              "kind": "answer",
+              "chapter": 3,
+              "star": false
+            }
+          ],
+          "guide": [
+            "从位扩展、字扩展到片选译码理解主存扩容。",
+            "根据地址范围选芯片，画数据线、地址线和片选信号。",
+            "位扩展 字扩展 字位扩展 片选 地址译码"
+          ],
+          "prereq": [
+            "3.2"
+          ]
+        },
+        {
+          "id": "3.4",
+          "title": "外部存储器",
+          "page": 113,
+          "bookPage": 102,
+          "kind": "topic",
+          "chapter": 3,
+          "star": false,
+          "children": [
+            {
+              "id": "3.4.1",
+              "title": "磁盘存储器",
+              "page": 113,
+              "bookPage": 102,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.4.2",
+              "title": "固态硬盘",
+              "page": 115,
+              "bookPage": 104,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.4.3",
+              "title": "本节习题精选",
+              "page": 116,
+              "bookPage": 105,
+              "kind": "exercise",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.4.4",
+              "title": "答案与解析",
+              "page": 118,
+              "bookPage": 107,
+              "kind": "answer",
+              "chapter": 3,
+              "star": false
+            }
+          ],
+          "guide": [
+            "将磁盘和 SSD 的结构与性能计算对应。",
+            "分解磁盘访问时间，解释 SSD 的擦写粒度和磨损问题。",
+            "磁盘 SSD 寻道 旋转延迟 传输 闪存"
+          ],
+          "prereq": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "3.5",
+          "title": "高速缓冲存储器",
+          "page": 120,
+          "bookPage": 109,
+          "kind": "topic",
+          "chapter": 3,
+          "star": false,
+          "children": [
+            {
+              "id": "3.5.1",
+              "title": "程序访问的局部性原理",
+              "page": 120,
+              "bookPage": 109,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.5.2",
+              "title": "Cache的基本工作原理",
+              "page": 121,
+              "bookPage": 110,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.5.3",
+              "title": "Cache和主存的映射方式",
+              "page": 122,
+              "bookPage": 111,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "Cache 地址拆分",
+              "tip": "按字节编址时块内偏移位数为 log₂(块字节数)；组索引由组数决定，剩余高位为标记。"
+            },
+            {
+              "id": "3.5.4",
+              "title": "Cache中主存块的替换算法",
+              "page": 125,
+              "bookPage": 114,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "替换算法",
+              "tip": "直接映射没有候选块选择；组相联在同一组内替换。LRU 元数据开销与具体实现有关。"
+            },
+            {
+              "id": "3.5.5",
+              "title": "Cache的一致性问题",
+              "page": 126,
+              "bookPage": 115,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "写策略",
+              "tip": "区分写回与写直达，以及写命中与写未命中策略；写回常需脏位，不要漏计状态位。"
+            },
+            {
+              "id": "3.5.6",
+              "title": "Cache容量的计算举例",
+              "page": 126,
+              "bookPage": 115,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "Cache 容量",
+              "tip": "数据容量与总容量不是一回事；总容量还可能包含标记、有效位、脏位及替换信息，按题目要求计入。"
+            },
+            {
+              "id": "3.5.7",
+              "title": "Cache的应用",
+              "page": 127,
+              "bookPage": 116,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.5.8",
+              "title": "本节习题精选",
+              "page": 128,
+              "bookPage": 117,
+              "kind": "exercise",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.5.9",
+              "title": "答案与解析",
+              "page": 133,
+              "bookPage": 122,
+              "kind": "answer",
+              "chapter": 3,
+              "star": false
+            }
+          ],
+          "guide": [
+            "围绕块映射、命中判定、替换和写策略理解 Cache。",
+            "拆分地址字段，模拟一串读写访问，并计算含标记与状态位的总容量。",
+            "Cache cache 直接映射 全相联 组相联 标记 替换 写回 写直达"
+          ],
+          "prereq": [
+            "3.1",
+            "2.1"
+          ]
+        },
+        {
+          "id": "3.6",
+          "title": "虚拟存储器",
+          "page": 141,
+          "bookPage": 130,
+          "kind": "topic",
+          "chapter": 3,
+          "star": false,
+          "children": [
+            {
+              "id": "3.6.1",
+              "title": "虚拟存储器的基本概念",
+              "page": 141,
+              "bookPage": 130,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.6.2",
+              "title": "页式虚拟存储器",
+              "page": 141,
+              "bookPage": 130,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "页式虚存",
+              "tip": "虚页号经 TLB 或页表变成物理页框号，页内偏移不变；TLB 未命中并不一定缺页。"
+            },
+            {
+              "id": "3.6.3",
+              "title": "段式虚拟存储器",
+              "page": 145,
+              "bookPage": 134,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.6.4",
+              "title": "段页式虚拟存储器",
+              "page": 145,
+              "bookPage": 134,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.6.5",
+              "title": "虚拟存储器与Cache的比较",
+              "page": 145,
+              "bookPage": 134,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.6.6",
+              "title": "本节习题精选",
+              "page": 146,
+              "bookPage": 135,
+              "kind": "exercise",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.6.7",
+              "title": "答案与解析",
+              "page": 152,
+              "bookPage": 141,
+              "kind": "answer",
+              "chapter": 3,
+              "star": false
+            }
+          ],
+          "guide": [
+            "把虚拟地址到物理地址的转换与 Cache 查询串联。",
+            "给出页表与 TLB，求物理地址并统计一次访存的访问次数。",
+            "虚拟地址 物理地址 页表 TLB 快表 缺页 段页式"
+          ],
+          "prereq": [
+            "3.5"
+          ]
+        },
+        {
+          "id": "3.7",
+          "title": "本章小结",
+          "page": 157,
+          "bookPage": 146,
+          "kind": "summary",
+          "chapter": 3,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        },
+        {
+          "id": "3.8",
+          "title": "常见问题和易混淆知识点",
+          "page": 158,
+          "bookPage": 147,
+          "kind": "summary",
+          "chapter": 3,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "title": "第4章 指令系统",
+      "page": 159,
+      "sections": [
+        {
+          "id": "4.1",
+          "title": "指令系统",
+          "page": 159,
+          "bookPage": 148,
+          "kind": "topic",
+          "chapter": 4,
+          "star": false,
+          "children": [
+            {
+              "id": "4.1.1",
+              "title": "指令集体系结构",
+              "page": 159,
+              "bookPage": 148,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.1.2",
+              "title": "指令的基本格式",
+              "page": 160,
+              "bookPage": 149,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.1.3",
+              "title": "定长操作码指令格式",
+              "page": 161,
+              "bookPage": 150,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.1.4",
+              "title": "扩展操作码指令格式",
+              "page": 161,
+              "bookPage": 150,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false,
+              "focus": "扩展操作码",
+              "tip": "短操作码占用的前缀不能再用于其他长操作码；分层扣除已用编码后计算可扩展数量。"
+            },
+            {
+              "id": "4.1.5",
+              "title": "指令的类型",
+              "page": 162,
+              "bookPage": 151,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.1.6",
+              "title": "本节习题精选",
+              "page": 162,
+              "bookPage": 151,
+              "kind": "exercise",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.1.7",
+              "title": "答案与解析",
+              "page": 164,
+              "bookPage": 153,
+              "kind": "answer",
+              "chapter": 4,
+              "star": false
+            }
+          ],
+          "guide": [
+            "把指令看作操作码与操作数定位信息的组合。",
+            "按指令长度与地址字段长度设计扩展操作码，并检查编码是否冲突。",
+            "ISA 操作码 指令格式 扩展操作码 地址码"
+          ],
+          "prereq": [
+            "1.2",
+            "2.1"
+          ]
+        },
+        {
+          "id": "4.2",
+          "title": "寻址方式",
+          "page": 167,
+          "bookPage": 156,
+          "kind": "topic",
+          "chapter": 4,
+          "star": false,
+          "children": [
+            {
+              "id": "4.2.1",
+              "title": "指令寻址和数据寻址",
+              "page": 167,
+              "bookPage": 156,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.2.2",
+              "title": "常见的数据寻址方式",
+              "page": 168,
+              "bookPage": 157,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false,
+              "focus": "有效地址",
+              "tip": "相对寻址中 PC 的取值时机和位移符号扩展依据题设；立即寻址的地址字段本身就是操作数。"
+            },
+            {
+              "id": "4.2.3",
+              "title": "本节习题精选",
+              "page": 171,
+              "bookPage": 160,
+              "kind": "exercise",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.2.4",
+              "title": "答案与解析",
+              "page": 177,
+              "bookPage": 166,
+              "kind": "answer",
+              "chapter": 4,
+              "star": false
+            }
+          ],
+          "guide": [
+            "区分指令所在地址、操作数有效地址与操作数本身。",
+            "对立即、直接、间接、相对、基址与变址寻址逐项求有效地址。",
+            "立即寻址 直接 间接 相对 基址 变址 EA PC"
+          ],
+          "prereq": [
+            "4.1"
+          ]
+        },
+        {
+          "id": "4.3",
+          "title": "程序的机器级代码表示",
+          "page": 182,
+          "bookPage": 171,
+          "kind": "topic",
+          "chapter": 4,
+          "star": false,
+          "children": [
+            {
+              "id": "4.3.1",
+              "title": "常用汇编指令介绍",
+              "page": 183,
+              "bookPage": 172,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.3.2",
+              "title": "选择语句的机器级表示",
+              "page": 187,
+              "bookPage": 176,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.3.3",
+              "title": "循环语句的机器级表示",
+              "page": 188,
+              "bookPage": 177,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.3.4",
+              "title": "过程调用的机器级表示",
+              "page": 190,
+              "bookPage": 179,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false,
+              "focus": "过程调用",
+              "tip": "跟踪参数、返回地址、被保存寄存器与局部变量；栈向低地址增长时 push 与 pop 的地址变化要一致。"
+            },
+            {
+              "id": "4.3.5",
+              "title": "本节习题精选",
+              "page": 192,
+              "bookPage": 181,
+              "kind": "exercise",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.3.6",
+              "title": "答案与解析",
+              "page": 198,
+              "bookPage": 187,
+              "kind": "answer",
+              "chapter": 4,
+              "star": false
+            }
+          ],
+          "guide": [
+            "把寄存器、标志位、控制转移与栈帧对应到高级语言。",
+            "跟踪选择、循环和过程调用的汇编执行，记录寄存器与栈变化。",
+            "汇编 x86 标志位 跳转 栈帧 调用 返回 参数"
+          ],
+          "prereq": [
+            "4.2",
+            "2.2"
+          ]
+        },
+        {
+          "id": "4.4",
+          "title": "CISC和RISC的基本概念",
+          "page": 201,
+          "bookPage": 190,
+          "kind": "topic",
+          "chapter": 4,
+          "star": false,
+          "children": [
+            {
+              "id": "4.4.1",
+              "title": "复杂指令系统计算机(CISC)",
+              "page": 202,
+              "bookPage": 191,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.4.2",
+              "title": "精简指令系统计算机(RISC)",
+              "page": 202,
+              "bookPage": 191,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.4.3",
+              "title": "CISC和RISC的比较",
+              "page": 202,
+              "bookPage": 191,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.4.4",
+              "title": "本节习题精选",
+              "page": 203,
+              "bookPage": 192,
+              "kind": "exercise",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.4.5",
+              "title": "答案与解析",
+              "page": 204,
+              "bookPage": 193,
+              "kind": "answer",
+              "chapter": 4,
+              "star": false
+            }
+          ],
+          "guide": [
+            "从指令复杂度与实现方式理解 CISC 与 RISC。",
+            "按指令格式、访存方式与控制实现比较两种设计取向。",
+            "CISC RISC 指令系统 load store"
+          ],
+          "prereq": [
+            "4.1"
+          ]
+        },
+        {
+          "id": "4.5",
+          "title": "本章小结",
+          "page": 204,
+          "bookPage": 193,
+          "kind": "summary",
+          "chapter": 4,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        },
+        {
+          "id": "4.6",
+          "title": "常见问题和易混淆知识点",
+          "page": 205,
+          "bookPage": 194,
+          "kind": "summary",
+          "chapter": 4,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "title": "第5章 中央处理器",
+      "page": 206,
+      "sections": [
+        {
+          "id": "5.1",
+          "title": "CPU的功能和基本结构",
+          "page": 206,
+          "bookPage": 195,
+          "kind": "topic",
+          "chapter": 5,
+          "star": false,
+          "children": [
+            {
+              "id": "5.1.1",
+              "title": "CPU的功能",
+              "page": 206,
+              "bookPage": 195,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.1.2",
+              "title": "CPU的基本结构",
+              "page": 207,
+              "bookPage": 196,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.1.3",
+              "title": "CPU中的寄存器",
+              "page": 208,
+              "bookPage": 197,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.1.4",
+              "title": "本节习题精选",
+              "page": 208,
+              "bookPage": 197,
+              "kind": "exercise",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.1.5",
+              "title": "答案与解析",
+              "page": 210,
+              "bookPage": 199,
+              "kind": "answer",
+              "chapter": 5,
+              "star": false
+            }
+          ],
+          "guide": [
+            "按运算、控制与状态保存划分 CPU 部件。",
+            "说明 PC、IR、MAR、MDR 与通用寄存器在一次访存中的作用。",
+            "CPU PC IR MAR MDR 寄存器 标志"
+          ],
+          "prereq": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "5.2",
+          "title": "指令执行过程",
+          "page": 212,
+          "bookPage": 201,
+          "kind": "topic",
+          "chapter": 5,
+          "star": false,
+          "children": [
+            {
+              "id": "5.2.1",
+              "title": "指令执行的一般流程",
+              "page": 212,
+              "bookPage": 201,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.2.2",
+              "title": "CPU的时序控制",
+              "page": 213,
+              "bookPage": 202,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.2.3",
+              "title": "指令周期的基本概念",
+              "page": 213,
+              "bookPage": 202,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false,
+              "focus": "不同周期",
+              "tip": "一条指令可能跨多个机器周期，一个机器周期可含多个时钟周期；不同 CPU 模型的定义依原书和题设。"
+            },
+            {
+              "id": "5.2.4",
+              "title": "处理器指令执行模型",
+              "page": 214,
+              "bookPage": 203,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.2.5",
+              "title": "本节习题精选",
+              "page": 215,
+              "bookPage": 204,
+              "kind": "exercise",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.2.6",
+              "title": "答案与解析",
+              "page": 216,
+              "bookPage": 205,
+              "kind": "answer",
+              "chapter": 5,
+              "star": false
+            }
+          ],
+          "guide": [
+            "把取指、译码和执行展开为时序上的微操作。",
+            "画出一条访存指令的执行流程，区分指令周期、机器周期与时钟周期。",
+            "取指 译码 执行 指令周期 机器周期 时钟周期"
+          ],
+          "prereq": [
+            "5.1",
+            "4.2"
+          ]
+        },
+        {
+          "id": "5.3",
+          "title": "数据通路的功能和基本结构",
+          "page": 217,
+          "bookPage": 206,
+          "kind": "topic",
+          "chapter": 5,
+          "star": false,
+          "children": [
+            {
+              "id": "5.3.1",
+              "title": "数据通路的功能",
+              "page": 217,
+              "bookPage": 206,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.3.2",
+              "title": "数据通路的组成",
+              "page": 217,
+              "bookPage": 206,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.3.3",
+              "title": "数据通路的组织与分类",
+              "page": 218,
+              "bookPage": 207,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.3.4",
+              "title": "单总线结构的数据通路",
+              "page": 219,
+              "bookPage": 208,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false,
+              "focus": "单总线约束",
+              "tip": "同一时刻通常只能有一个部件驱动内部总线；双操作数运算常需暂存寄存器配合 ALU。"
+            },
+            {
+              "id": "5.3.5",
+              "title": "专用结构的数据通路",
+              "page": 221,
+              "bookPage": 210,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.3.6",
+              "title": "本节习题精选",
+              "page": 224,
+              "bookPage": 213,
+              "kind": "exercise",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.3.7",
+              "title": "答案与解析",
+              "page": 232,
+              "bookPage": 221,
+              "kind": "answer",
+              "chapter": 5,
+              "star": false
+            }
+          ],
+          "guide": [
+            "沿数据实际流动的方向分析寄存器、总线与 ALU。",
+            "对给定数据通路写出一条指令的微操作序列与控制信号。",
+            "数据通路 单总线 ALU 微操作 控制信号"
+          ],
+          "prereq": [
+            "5.2"
+          ]
+        },
+        {
+          "id": "5.4",
+          "title": "控制器的功能和工作原理",
+          "page": 239,
+          "bookPage": 228,
+          "kind": "topic",
+          "chapter": 5,
+          "star": false,
+          "children": [
+            {
+              "id": "5.4.1",
+              "title": "控制器的结构和功能",
+              "page": 239,
+              "bookPage": 228,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.4.2",
+              "title": "硬布线控制器",
+              "page": 240,
+              "bookPage": 229,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.4.3",
+              "title": "微程序控制器",
+              "page": 240,
+              "bookPage": 229,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false,
+              "focus": "微程序",
+              "tip": "机器指令通过一段微程序实现，微指令规定某个控制步的微操作；控制存储器容量由字数与字长共同决定。"
+            },
+            {
+              "id": "5.4.4",
+              "title": "本节习题精选",
+              "page": 245,
+              "bookPage": 234,
+              "kind": "exercise",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.4.5",
+              "title": "答案与解析",
+              "page": 249,
+              "bookPage": 238,
+              "kind": "answer",
+              "chapter": 5,
+              "star": false
+            }
+          ],
+          "guide": [
+            "对比由逻辑产生控制信号与读取微指令两种控制方式。",
+            "由微操作需求设计微指令字段，区分机器指令与微指令。",
+            "硬布线 微程序 微指令 控制存储器 编码"
+          ],
+          "prereq": [
+            "5.3"
+          ]
+        },
+        {
+          "id": "5.5",
+          "title": "异常和中断机制",
+          "page": 253,
+          "bookPage": 242,
+          "kind": "topic",
+          "chapter": 5,
+          "star": false,
+          "children": [
+            {
+              "id": "5.5.1",
+              "title": "异常和中断的基本概念",
+              "page": 253,
+              "bookPage": 242,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.5.2",
+              "title": "异常和中断的分类",
+              "page": 253,
+              "bookPage": 242,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.5.3",
+              "title": "异常和中断响应过程",
+              "page": 254,
+              "bookPage": 243,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false,
+              "focus": "中断现场",
+              "tip": "区分断点和处理器状态的保存、查中断向量、转入服务及返回；具体由软硬件完成的边界依模型。"
+            },
+            {
+              "id": "5.5.4",
+              "title": "本节习题精选",
+              "page": 255,
+              "bookPage": 244,
+              "kind": "exercise",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.5.5",
+              "title": "答案与解析",
+              "page": 256,
+              "bookPage": 245,
+              "kind": "answer",
+              "chapter": 5,
+              "star": false
+            }
+          ],
+          "guide": [
+            "按事件来源、响应时机和现场保存理解中断异常。",
+            "画出中断响应、服务与返回，标明硬件自动完成与软件完成的动作。",
+            "中断 异常 断点 现场 向量 屏蔽 优先级"
+          ],
+          "prereq": [
+            "5.2"
+          ]
+        },
+        {
+          "id": "5.6",
+          "title": "指令流水线",
+          "page": 258,
+          "bookPage": 247,
+          "kind": "topic",
+          "chapter": 5,
+          "star": false,
+          "children": [
+            {
+              "id": "5.6.1",
+              "title": "指令流水线的基本概念",
+              "page": 258,
+              "bookPage": 247,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false,
+              "focus": "流水计算",
+              "tip": "等时 k 段、无停顿时，n 条指令常需 k+n−1 个周期；不等时、空泡和分支损失要另计。"
+            },
+            {
+              "id": "5.6.2",
+              "title": "流水线的基本实现",
+              "page": 259,
+              "bookPage": 248,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.6.3",
+              "title": "MIPS指令集的流水段分析",
+              "page": 260,
+              "bookPage": 249,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.6.4",
+              "title": "流水线的冒险与处理",
+              "page": 262,
+              "bookPage": 251,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false,
+              "focus": "流水冒险",
+              "tip": "先识别资源冲突、数据相关与控制相关，再判断转发能消除哪些停顿；load-use 常需额外等待。"
+            },
+            {
+              "id": "5.6.5",
+              "title": "高级流水线技术",
+              "page": 265,
+              "bookPage": 254,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.6.6",
+              "title": "本节习题精选",
+              "page": 266,
+              "bookPage": 255,
+              "kind": "exercise",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.6.7",
+              "title": "答案与解析",
+              "page": 271,
+              "bookPage": 260,
+              "kind": "answer",
+              "chapter": 5,
+              "star": false
+            }
+          ],
+          "guide": [
+            "把多条指令放在重叠时间线上分析流水执行。",
+            "画流水时空图，识别结构、数据、控制冒险并计算周期数。",
+            "流水线 pipeline MIPS 冒险 转发 阻塞 分支预测 吞吐率 加速比"
+          ],
+          "prereq": [
+            "5.3",
+            "4.2"
+          ]
+        },
+        {
+          "id": "5.7",
+          "title": "多处理器的基本概念",
+          "page": 278,
+          "bookPage": 267,
+          "kind": "topic",
+          "chapter": 5,
+          "star": false,
+          "children": [
+            {
+              "id": "5.7.1",
+              "title": "SISD、SIMD、MIMD的基本概念",
+              "page": 278,
+              "bookPage": 267,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.7.2",
+              "title": "硬件多线程的基本概念",
+              "page": 279,
+              "bookPage": 268,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.7.3",
+              "title": "多核处理器的基本概念",
+              "page": 280,
+              "bookPage": 269,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.7.4",
+              "title": "共享内存多处理器的基本概念",
+              "page": 280,
+              "bookPage": 269,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.7.5",
+              "title": "本节习题精选",
+              "page": 281,
+              "bookPage": 270,
+              "kind": "exercise",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.7.6",
+              "title": "答案与解析",
+              "page": 282,
+              "bookPage": 271,
+              "kind": "answer",
+              "chapter": 5,
+              "star": false
+            }
+          ],
+          "guide": [
+            "从指令流与数据流分类认识并行处理组织。",
+            "比较 SIMD、MIMD、硬件多线程与多核，共享内存下考虑一致性问题。",
+            "SISD SIMD MIMD 多核 多线程 共享内存"
+          ],
+          "prereq": [
+            "5.6"
+          ]
+        },
+        {
+          "id": "5.8",
+          "title": "本章小结",
+          "page": 283,
+          "bookPage": 272,
+          "kind": "summary",
+          "chapter": 5,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        },
+        {
+          "id": "5.9",
+          "title": "常见问题和易混淆知识点",
+          "page": 284,
+          "bookPage": 273,
+          "kind": "summary",
+          "chapter": 5,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        }
+      ]
+    },
+    {
+      "id": "ch6",
+      "title": "第6章 总线",
+      "page": 285,
+      "sections": [
+        {
+          "id": "6.1",
+          "title": "总线概述",
+          "page": 285,
+          "bookPage": 274,
+          "kind": "topic",
+          "chapter": 6,
+          "star": false,
+          "children": [
+            {
+              "id": "6.1.1",
+              "title": "总线的分类",
+              "page": 285,
+              "bookPage": 274,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.1.2",
+              "title": "常见的总线标准",
+              "page": 286,
+              "bookPage": 275,
+              "kind": "topic",
+              "chapter": 6,
+              "star": true
+            },
+            {
+              "id": "6.1.3",
+              "title": "总线的性能指标",
+              "page": 287,
+              "bookPage": 276,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false,
+              "focus": "总线带宽",
+              "tip": "理论带宽=每次有效数据量×每秒传输次数；区分时钟频率与传输率，实际有效带宽还受协议开销影响。"
+            },
+            {
+              "id": "6.1.4",
+              "title": "总线的结构",
+              "page": 287,
+              "bookPage": 276,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.1.5",
+              "title": "本节习题精选",
+              "page": 289,
+              "bookPage": 278,
+              "kind": "exercise",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.1.6",
+              "title": "答案与解析",
+              "page": 291,
+              "bookPage": 280,
+              "kind": "answer",
+              "chapter": 6,
+              "star": false
+            }
+          ],
+          "guide": [
+            "用连接对象、传输内容与性能指标理解总线。",
+            "由总线宽度、频率和每周期传输次数计算理论带宽。",
+            "总线 数据总线 地址总线 控制总线 带宽"
+          ],
+          "prereq": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "6.2",
+          "title": "总线事务和定时",
+          "page": 294,
+          "bookPage": 283,
+          "kind": "topic",
+          "chapter": 6,
+          "star": false,
+          "children": [
+            {
+              "id": "6.2.1",
+              "title": "总线事务",
+              "page": 294,
+              "bookPage": 283,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.2.2",
+              "title": "总线定时",
+              "page": 295,
+              "bookPage": 284,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.2.3",
+              "title": "本节习题精选",
+              "page": 297,
+              "bookPage": 286,
+              "kind": "exercise",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.2.4",
+              "title": "答案与解析",
+              "page": 299,
+              "bookPage": 288,
+              "kind": "answer",
+              "chapter": 6,
+              "star": false
+            }
+          ],
+          "guide": [
+            "把一次传输分解为请求、寻址、传送与结束。",
+            "比较同步、异步和半同步定时，并画出握手关系。",
+            "总线事务 同步 异步 半同步 握手 突发传输"
+          ],
+          "prereq": [
+            "6.1"
+          ]
+        },
+        {
+          "id": "6.3",
+          "title": "本章小结",
+          "page": 301,
+          "bookPage": 290,
+          "kind": "summary",
+          "chapter": 6,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        },
+        {
+          "id": "6.4",
+          "title": "常见问题和易混淆知识点",
+          "page": 301,
+          "bookPage": 290,
+          "kind": "summary",
+          "chapter": 6,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        }
+      ]
+    },
+    {
+      "id": "ch7",
+      "title": "第7章 输入/输出系统",
+      "page": 302,
+      "sections": [
+        {
+          "id": "7.1",
+          "title": "I/O系统基本概念",
+          "page": 302,
+          "bookPage": 291,
+          "kind": "topic",
+          "chapter": 7,
+          "star": true,
+          "children": [
+            {
+              "id": "7.1.1",
+              "title": "输入/输出系统",
+              "page": 302,
+              "bookPage": 291,
+              "kind": "topic",
+              "chapter": 7,
+              "star": true
+            },
+            {
+              "id": "7.1.2",
+              "title": "外部设备",
+              "page": 303,
+              "bookPage": 292,
+              "kind": "topic",
+              "chapter": 7,
+              "star": true
+            },
+            {
+              "id": "7.1.3",
+              "title": "本节习题精选",
+              "page": 304,
+              "bookPage": 293,
+              "kind": "exercise",
+              "chapter": 7,
+              "star": true
+            },
+            {
+              "id": "7.1.4",
+              "title": "答案与解析",
+              "page": 304,
+              "bookPage": 293,
+              "kind": "answer",
+              "chapter": 7,
+              "star": true
+            }
+          ],
+          "guide": [
+            "先建立主机、接口与外部设备之间的关系。",
+            "画出输入输出系统的组成，说明不同外设传送的数据类型。",
+            "I/O 外设 控制器 输入 输出"
+          ],
+          "prereq": [
+            "1.2"
+          ]
+        },
+        {
+          "id": "7.2",
+          "title": "I/O接口",
+          "page": 304,
+          "bookPage": 293,
+          "kind": "topic",
+          "chapter": 7,
+          "star": false,
+          "children": [
+            {
+              "id": "7.2.1",
+              "title": "I/O接口的功能",
+              "page": 305,
+              "bookPage": 294,
+              "kind": "topic",
+              "chapter": 7,
+              "star": false
+            },
+            {
+              "id": "7.2.2",
+              "title": "I/O接口的基本结构",
+              "page": 305,
+              "bookPage": 294,
+              "kind": "topic",
+              "chapter": 7,
+              "star": false
+            },
+            {
+              "id": "7.2.3",
+              "title": "I/O接口的类型",
+              "page": 306,
+              "bookPage": 295,
+              "kind": "topic",
+              "chapter": 7,
+              "star": false
+            },
+            {
+              "id": "7.2.4",
+              "title": "I/O端口及其编址",
+              "page": 306,
+              "bookPage": 295,
+              "kind": "topic",
+              "chapter": 7,
+              "star": false
+            },
+            {
+              "id": "7.2.5",
+              "title": "本节习题精选",
+              "page": 306,
+              "bookPage": 295,
+              "kind": "exercise",
+              "chapter": 7,
+              "star": false
+            },
+            {
+              "id": "7.2.6",
+              "title": "答案与解析",
+              "page": 308,
+              "bookPage": 297,
+              "kind": "answer",
+              "chapter": 7,
+              "star": false
+            }
+          ],
+          "guide": [
+            "从寄存器与编址看 CPU 如何访问设备接口。",
+            "区分数据、状态与控制端口，比较统一编址和独立编址。",
+            "I/O接口 端口 MMIO 统一编址 独立编址"
+          ],
+          "prereq": [
+            "6.1",
+            "7.1"
+          ]
+        },
+        {
+          "id": "7.3",
+          "title": "I/O方式",
+          "page": 310,
+          "bookPage": 299,
+          "kind": "topic",
+          "chapter": 7,
+          "star": false,
+          "children": [
+            {
+              "id": "7.3.1",
+              "title": "程序查询方式",
+              "page": 310,
+              "bookPage": 299,
+              "kind": "topic",
+              "chapter": 7,
+              "star": false
+            },
+            {
+              "id": "7.3.2",
+              "title": "程序中断方式",
+              "page": 311,
+              "bookPage": 300,
+              "kind": "topic",
+              "chapter": 7,
+              "star": false,
+              "focus": "程序中断",
+              "tip": "区分中断响应优先级与中断处理优先级；嵌套关系需结合屏蔽字和开中断时机。"
+            },
+            {
+              "id": "7.3.3",
+              "title": "DMA方式",
+              "page": 316,
+              "bookPage": 305,
+              "kind": "topic",
+              "chapter": 7,
+              "star": false,
+              "focus": "DMA",
+              "tip": "CPU 负责初始化等控制工作，数据通常在设备与主存间传送；块传送完成仍可能需要中断通知。"
+            },
+            {
+              "id": "7.3.4",
+              "title": "本节习题精选",
+              "page": 320,
+              "bookPage": 309,
+              "kind": "exercise",
+              "chapter": 7,
+              "star": false
+            },
+            {
+              "id": "7.3.5",
+              "title": "答案与解析",
+              "page": 328,
+              "bookPage": 317,
+              "kind": "answer",
+              "chapter": 7,
+              "star": false
+            }
+          ],
+          "guide": [
+            "按 CPU 参与程度比较查询、中断与 DMA。",
+            "对三种 I/O 方式分别画出控制与数据流，估算 CPU 开销。",
+            "程序查询 中断 DMA 周期挪用 中断屏蔽"
+          ],
+          "prereq": [
+            "7.2",
+            "5.5"
+          ]
+        },
+        {
+          "id": "7.4",
+          "title": "本章小结",
+          "page": 337,
+          "bookPage": 326,
+          "kind": "summary",
+          "chapter": 7,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        },
+        {
+          "id": "7.5",
+          "title": "常见问题和易混淆知识点",
+          "page": 337,
+          "bookPage": 326,
+          "kind": "summary",
+          "chapter": 7,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-03"
+}

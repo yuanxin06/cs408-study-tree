@@ -1,0 +1,2071 @@
+{
+  "title": "计算机网络知识树",
+  "pdf": "",
+  "offset": 11,
+  "chapters": [
+    {
+      "id": "ch1",
+      "title": "第1章 计算机网络体系结构",
+      "page": 12,
+      "sections": [
+        {
+          "id": "1.1",
+          "title": "计算机网络概述",
+          "page": 12,
+          "bookPage": 1,
+          "kind": "topic",
+          "chapter": 1,
+          "star": false,
+          "children": [
+            {
+              "id": "1.1.1",
+              "title": "计算机网络的概念",
+              "page": 12,
+              "bookPage": 1,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.1.2",
+              "title": "计算机网络的组成",
+              "page": 13,
+              "bookPage": 2,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.1.3",
+              "title": "计算机网络的功能",
+              "page": 13,
+              "bookPage": 2,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.1.4",
+              "title": "电路交换、报文交换与分组交换",
+              "page": 14,
+              "bookPage": 3,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false,
+              "focus": "三种交换方式",
+              "tip": "画出建立连接、传输、存储转发和释放的时间轴，明确题目是否计入建链。"
+            },
+            {
+              "id": "1.1.5",
+              "title": "计算机网络的分类",
+              "page": 16,
+              "bookPage": 5,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.1.6",
+              "title": "计算机网络的性能指标",
+              "page": 18,
+              "bookPage": 7,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false,
+              "focus": "时延与性能指标",
+              "tip": "发送时延 L/R；传播时延 d/v。逐跳题分别处理发送、传播、处理和排队；注意 bit 与 Byte。"
+            },
+            {
+              "id": "1.1.7",
+              "title": "本节习题精选",
+              "page": 20,
+              "bookPage": 9,
+              "kind": "exercise",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.1.8",
+              "title": "答案与解析",
+              "page": 23,
+              "bookPage": 12,
+              "kind": "answer",
+              "chapter": 1,
+              "star": false
+            }
+          ],
+          "guide": [
+            "先建立“网络由什么组成、怎样交换数据、怎样评价性能”的框架。",
+            "用同一份数据比较三种交换方式；区分发送时延与传播时延。",
+            "交换方式 时延 带宽 吞吐量 RTT 利用率"
+          ],
+          "prereq": []
+        },
+        {
+          "id": "1.2",
+          "title": "计算机网络体系结构与参考模型",
+          "page": 26,
+          "bookPage": 15,
+          "kind": "topic",
+          "chapter": 1,
+          "star": false,
+          "children": [
+            {
+              "id": "1.2.1",
+              "title": "计算机网络分层结构",
+              "page": 26,
+              "bookPage": 15,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.2.2",
+              "title": "计算机网络协议、服务、接口的概念",
+              "page": 27,
+              "bookPage": 16,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.2.3",
+              "title": "OSI参考模型和TCP/IP模型",
+              "page": 28,
+              "bookPage": 17,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false,
+              "focus": "分层模型",
+              "tip": "能把常见协议、设备和 PDU 放回对应层，并描述封装与解封装。"
+            },
+            {
+              "id": "1.2.4",
+              "title": "本节习题精选",
+              "page": 33,
+              "bookPage": 22,
+              "kind": "exercise",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.2.5",
+              "title": "答案与解析",
+              "page": 36,
+              "bookPage": 25,
+              "kind": "answer",
+              "chapter": 1,
+              "star": false
+            }
+          ],
+          "guide": [
+            "把分层当作职责划分：每层向上提供服务，通过协议与对等层协作。",
+            "画出 OSI 与 TCP/IP 对照图，解释协议、服务和接口的区别。",
+            "OSI TCP/IP 封装 解封装 PDU SDU SAP"
+          ],
+          "prereq": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "1.3",
+          "title": "本章小结及疑难点",
+          "page": 39,
+          "bookPage": 28,
+          "kind": "summary",
+          "chapter": 1,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "title": "第2章 物理层",
+      "page": 41,
+      "sections": [
+        {
+          "id": "2.1",
+          "title": "通信基础",
+          "page": 41,
+          "bookPage": 30,
+          "kind": "topic",
+          "chapter": 2,
+          "star": false,
+          "children": [
+            {
+              "id": "2.1.1",
+              "title": "基本概念",
+              "page": 41,
+              "bookPage": 30,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.1.2",
+              "title": "信道的极限容量",
+              "page": 42,
+              "bookPage": 31,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false,
+              "focus": "信道容量",
+              "tip": "理想低通信道：2B·log₂V；有噪声信道：B·log₂(1+S/N)。信噪比若为 dB，先换成 10^(dB/10)。"
+            },
+            {
+              "id": "2.1.3",
+              "title": "编码与调制",
+              "page": 44,
+              "bookPage": 33,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false,
+              "focus": "编码与调制",
+              "tip": "按给定约定画 NRZ、曼彻斯特和差分曼彻斯特；分清码元速率与比特率。"
+            },
+            {
+              "id": "2.1.4",
+              "title": "本节习题精选",
+              "page": 46,
+              "bookPage": 35,
+              "kind": "exercise",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.1.5",
+              "title": "答案与解析",
+              "page": 49,
+              "bookPage": 38,
+              "kind": "answer",
+              "chapter": 2,
+              "star": false
+            }
+          ],
+          "guide": [
+            "把数据、信号、码元、速率连起来，再学习容量上限与编码调制。",
+            "给定带宽、信噪比和码元状态数，判断该用哪个容量公式。",
+            "奈奎斯特 奈氏 香农 波特 bit/s 编码 调制 曼彻斯特"
+          ],
+          "prereq": [
+            "1.1.6"
+          ]
+        },
+        {
+          "id": "2.2",
+          "title": "传输介质",
+          "page": 53,
+          "bookPage": 42,
+          "kind": "topic",
+          "chapter": 2,
+          "star": false,
+          "children": [
+            {
+              "id": "2.2.1",
+              "title": "双绞线、同轴电缆、光纤与无线传输介质",
+              "page": 53,
+              "bookPage": 42,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.2.2",
+              "title": "物理层接口的特性",
+              "page": 55,
+              "bookPage": 44,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.2.3",
+              "title": "本节习题精选",
+              "page": 55,
+              "bookPage": 44,
+              "kind": "exercise",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.2.4",
+              "title": "答案与解析",
+              "page": 56,
+              "bookPage": 45,
+              "kind": "answer",
+              "chapter": 2,
+              "star": false
+            }
+          ],
+          "guide": [
+            "按介质的传输特性和适用场景对比记忆。",
+            "比较双绞线、同轴电缆、光纤；说出接口的四类特性。",
+            "双绞线 光纤 无线 机械 电气 功能 规程"
+          ],
+          "prereq": []
+        },
+        {
+          "id": "2.3",
+          "title": "物理层设备",
+          "page": 57,
+          "bookPage": 46,
+          "kind": "topic",
+          "chapter": 2,
+          "star": false,
+          "children": [
+            {
+              "id": "2.3.1",
+              "title": "中继器",
+              "page": 57,
+              "bookPage": 46,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.3.2",
+              "title": "集线器",
+              "page": 57,
+              "bookPage": 46,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.3.3",
+              "title": "本节习题精选",
+              "page": 58,
+              "bookPage": 47,
+              "kind": "exercise",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.3.4",
+              "title": "答案与解析",
+              "page": 59,
+              "bookPage": 48,
+              "kind": "answer",
+              "chapter": 2,
+              "star": false
+            }
+          ],
+          "guide": [
+            "物理层设备处理比特，先弄清设备能识别什么信息。",
+            "解释集线器怎样转发信号，以及冲突域会不会被隔离。",
+            "中继器 集线器 hub 冲突域"
+          ],
+          "prereq": []
+        },
+        {
+          "id": "2.4",
+          "title": "本章小结及疑难点",
+          "page": 59,
+          "bookPage": 48,
+          "kind": "summary",
+          "chapter": 2,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "title": "第3章 数据链路层",
+      "page": 61,
+      "sections": [
+        {
+          "id": "3.1",
+          "title": "数据链路层的功能",
+          "page": 61,
+          "bookPage": 50,
+          "kind": "topic",
+          "chapter": 3,
+          "star": false,
+          "children": [
+            {
+              "id": "3.1.1",
+              "title": "数据链路层所处的地位",
+              "page": 62,
+              "bookPage": 51,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.1.2",
+              "title": "链路管理",
+              "page": 62,
+              "bookPage": 51,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.1.3",
+              "title": "封装成帧与透明传输",
+              "page": 63,
+              "bookPage": 52,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.1.4",
+              "title": "流量控制",
+              "page": 63,
+              "bookPage": 52,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.1.5",
+              "title": "差错检测与可靠传输",
+              "page": 63,
+              "bookPage": 52,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.1.6",
+              "title": "本节习题精选",
+              "page": 63,
+              "bookPage": 52,
+              "kind": "exercise",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.1.7",
+              "title": "答案与解析",
+              "page": 64,
+              "bookPage": 53,
+              "kind": "answer",
+              "chapter": 3,
+              "star": false
+            }
+          ],
+          "guide": [
+            "用一条链路上的帧传输串起组帧、差错控制、流量控制。",
+            "说明透明传输与可靠传输各解决什么问题。",
+            "帧 链路管理 透明传输 差错 流量"
+          ],
+          "prereq": []
+        },
+        {
+          "id": "3.2",
+          "title": "组帧",
+          "page": 65,
+          "bookPage": 54,
+          "kind": "topic",
+          "chapter": 3,
+          "star": false,
+          "children": [
+            {
+              "id": "3.2.1",
+              "title": "字符计数法",
+              "page": 65,
+              "bookPage": 54,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.2.2",
+              "title": "字节填充法",
+              "page": 65,
+              "bookPage": 54,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.2.3",
+              "title": "零比特填充法",
+              "page": 66,
+              "bookPage": 55,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.2.4",
+              "title": "违规编码法",
+              "page": 66,
+              "bookPage": 55,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.2.5",
+              "title": "本节习题精选",
+              "page": 66,
+              "bookPage": 55,
+              "kind": "exercise",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.2.6",
+              "title": "答案与解析",
+              "page": 66,
+              "bookPage": 55,
+              "kind": "answer",
+              "chapter": 3,
+              "star": false
+            }
+          ],
+          "guide": [
+            "组帧要能找到边界，也要允许载荷中出现特殊比特模式。",
+            "手工进行一次字节填充与零比特填充，并还原原始数据。",
+            "字符计数 字节填充 零比特填充 违规编码"
+          ],
+          "prereq": [
+            "3.1"
+          ]
+        },
+        {
+          "id": "3.3",
+          "title": "差错控制",
+          "page": 67,
+          "bookPage": 56,
+          "kind": "topic",
+          "chapter": 3,
+          "star": false,
+          "children": [
+            {
+              "id": "3.3.1",
+              "title": "检错编码",
+              "page": 68,
+              "bookPage": 57,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "CRC 检错",
+              "tip": "按生成多项式补零，进行模2除法得到余数；余数为零不意味着绝对没有错误。"
+            },
+            {
+              "id": "3.3.2",
+              "title": "纠错编码",
+              "page": 69,
+              "bookPage": 58,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "海明码纠错",
+              "tip": "先确定数据位与校验位数量，再按校验位覆盖关系定位出错位置。"
+            },
+            {
+              "id": "3.3.3",
+              "title": "本节习题精选",
+              "page": 70,
+              "bookPage": 59,
+              "kind": "exercise",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.3.4",
+              "title": "答案与解析",
+              "page": 71,
+              "bookPage": 60,
+              "kind": "answer",
+              "chapter": 3,
+              "star": false
+            }
+          ],
+          "guide": [
+            "先区分检错和纠错，再做编码计算。",
+            "完成 CRC 模2除法；由校验位确定海明码可检测或纠正的错误。",
+            "CRC 循环冗余校验 海明 汉明 奇偶校验 模2除法"
+          ],
+          "prereq": [
+            "3.2"
+          ]
+        },
+        {
+          "id": "3.4",
+          "title": "流量控制与可靠传输机制",
+          "page": 72,
+          "bookPage": 61,
+          "kind": "topic",
+          "chapter": 3,
+          "star": false,
+          "children": [
+            {
+              "id": "3.4.1",
+              "title": "流量控制与滑动窗口机制",
+              "page": 72,
+              "bookPage": 61,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "滑动窗口",
+              "tip": "n 位序号下，GBN 通常满足 W发送≤2ⁿ−1，W接收=1；SR 满足 W发送+W接收≤2ⁿ，等大窗口时 W≤2ⁿ⁻¹。"
+            },
+            {
+              "id": "3.4.2",
+              "title": "可靠传输机制",
+              "page": 74,
+              "bookPage": 63,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "停等 / GBN / SR",
+              "tip": "重点跟踪 ACK 含义、超时对象、乱序帧处理与重传范围；利用率计算先明确 ACK 时延是否忽略。"
+            },
+            {
+              "id": "3.4.3",
+              "title": "本节习题精选",
+              "page": 78,
+              "bookPage": 67,
+              "kind": "exercise",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.4.4",
+              "title": "答案与解析",
+              "page": 83,
+              "bookPage": 72,
+              "kind": "answer",
+              "chapter": 3,
+              "star": false
+            }
+          ],
+          "guide": [
+            "用时间线理解确认、超时、重传和滑动窗口。",
+            "对同一丢帧场景分别画出停止等待、GBN、SR 的发送与接收窗口。",
+            "停等 停止等待 ARQ GBN SR 后退N帧 选择重传 窗口 利用率"
+          ],
+          "prereq": [
+            "1.1.6",
+            "3.3"
+          ]
+        },
+        {
+          "id": "3.5",
+          "title": "介质访问控制",
+          "page": 88,
+          "bookPage": 77,
+          "kind": "topic",
+          "chapter": 3,
+          "star": false,
+          "children": [
+            {
+              "id": "3.5.1",
+              "title": "信道划分介质访问控制",
+              "page": 89,
+              "bookPage": 78,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.5.2",
+              "title": "随机访问介质访问控制",
+              "page": 91,
+              "bookPage": 80,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "随机访问",
+              "tip": "CSMA/CD 的最小帧发送时间应覆盖往返传播时延；无线 CSMA/CA 采用碰撞避免，注意两者机制区别。"
+            },
+            {
+              "id": "3.5.3",
+              "title": "轮询访问：令牌传递协议",
+              "page": 93,
+              "bookPage": 82,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.5.4",
+              "title": "本节习题精选",
+              "page": 94,
+              "bookPage": 83,
+              "kind": "exercise",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.5.5",
+              "title": "答案与解析",
+              "page": 96,
+              "bookPage": 85,
+              "kind": "answer",
+              "chapter": 3,
+              "star": false
+            }
+          ],
+          "guide": [
+            "共享信道需要决定谁在什么时候发送。",
+            "对比信道划分、随机访问和轮询；解释碰撞检测与碰撞避免。",
+            "FDM TDM WDM CDM CDMA ALOHA CSMA/CD CSMA/CA 退避"
+          ],
+          "prereq": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "3.6",
+          "title": "局域网",
+          "page": 98,
+          "bookPage": 87,
+          "kind": "topic",
+          "chapter": 3,
+          "star": false,
+          "children": [
+            {
+              "id": "3.6.1",
+              "title": "局域网的基本概念和体系结构",
+              "page": 98,
+              "bookPage": 87,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.6.2",
+              "title": "以太网与IEEE 802.3",
+              "page": 99,
+              "bookPage": 88,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "以太网",
+              "tip": "区分 MAC 帧长与线上额外开销；只在适用共享、半双工场景讨论 CSMA/CD 碰撞约束。"
+            },
+            {
+              "id": "3.6.3",
+              "title": "IEEE 802.11无线局域网",
+              "page": 104,
+              "bookPage": 93,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "无线局域网",
+              "tip": "理解 CSMA/CA、确认、RTS/CTS；帧地址含义需结合 To DS / From DS 判断。"
+            },
+            {
+              "id": "3.6.4",
+              "title": "VLAN基本概念与基本原理",
+              "page": 110,
+              "bookPage": 99,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "VLAN",
+              "tip": "按端口或其他策略划分逻辑广播域，学习标签字段与跨交换机链路。"
+            },
+            {
+              "id": "3.6.5",
+              "title": "本节习题精选",
+              "page": 111,
+              "bookPage": 100,
+              "kind": "exercise",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.6.6",
+              "title": "答案与解析",
+              "page": 117,
+              "bookPage": 106,
+              "kind": "answer",
+              "chapter": 3,
+              "star": false
+            }
+          ],
+          "guide": [
+            "把以太网、无线局域网、VLAN 放在同一张局域网图上。",
+            "分析 MAC 帧与无线帧；判断一个 VLAN 中的广播会到哪里。",
+            "Ethernet MAC 802.3 802.11 WLAN VLAN 最小帧长"
+          ],
+          "prereq": [
+            "3.2",
+            "3.5"
+          ]
+        },
+        {
+          "id": "3.7",
+          "title": "广域网",
+          "page": 124,
+          "bookPage": 113,
+          "kind": "topic",
+          "chapter": 3,
+          "star": false,
+          "children": [
+            {
+              "id": "3.7.1",
+              "title": "广域网的基本概念",
+              "page": 124,
+              "bookPage": 113,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.7.2",
+              "title": "点对点协议",
+              "page": 125,
+              "bookPage": 114,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.7.3",
+              "title": "本节习题精选",
+              "page": 126,
+              "bookPage": 115,
+              "kind": "exercise",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.7.4",
+              "title": "答案与解析",
+              "page": 127,
+              "bookPage": 116,
+              "kind": "answer",
+              "chapter": 3,
+              "star": false
+            }
+          ],
+          "guide": [
+            "了解广域网，再用 PPP 理解点到点链路上的封装。",
+            "对比 PPP 与以太网的应用场景、帧格式和透明传输方法。",
+            "WAN PPP 点对点协议"
+          ],
+          "prereq": []
+        },
+        {
+          "id": "3.8",
+          "title": "数据链路层设备",
+          "page": 128,
+          "bookPage": 117,
+          "kind": "topic",
+          "chapter": 3,
+          "star": false,
+          "children": [
+            {
+              "id": "3.8.1",
+              "title": "网桥的基本概念",
+              "page": 128,
+              "bookPage": 117,
+              "kind": "topic",
+              "chapter": 3,
+              "star": true
+            },
+            {
+              "id": "3.8.2",
+              "title": "以太网交换机",
+              "page": 129,
+              "bookPage": 118,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "交换机自学习",
+              "tip": "按源 MAC 学习入端口，按目的 MAC 查表；未知目的与广播通常向其余允许端口泛洪。"
+            },
+            {
+              "id": "3.8.3",
+              "title": "共享式以太网",
+              "page": 131,
+              "bookPage": 120,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.8.4",
+              "title": "本节习题精选",
+              "page": 131,
+              "bookPage": 120,
+              "kind": "exercise",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.8.5",
+              "title": "答案与解析",
+              "page": 134,
+              "bookPage": 123,
+              "kind": "answer",
+              "chapter": 3,
+              "star": false
+            }
+          ],
+          "guide": [
+            "以交换机转发表为线索，理解自学习和帧转发。",
+            "给定一串帧，逐步更新交换表，判断过滤、转发或泛洪。",
+            "网桥 交换机 自学习 转发表 泛洪 冲突域 广播域"
+          ],
+          "prereq": [
+            "3.6"
+          ]
+        },
+        {
+          "id": "3.9",
+          "title": "本章小结及疑难点",
+          "page": 137,
+          "bookPage": 126,
+          "kind": "summary",
+          "chapter": 3,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "title": "第4章 网络层",
+      "page": 138,
+      "sections": [
+        {
+          "id": "4.1",
+          "title": "网络层的功能",
+          "page": 138,
+          "bookPage": 127,
+          "kind": "topic",
+          "chapter": 4,
+          "star": false,
+          "children": [
+            {
+              "id": "4.1.1",
+              "title": "异构网络互连",
+              "page": 139,
+              "bookPage": 128,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.1.2",
+              "title": "路由与转发",
+              "page": 139,
+              "bookPage": 128,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.1.3",
+              "title": "网络层提供的两种服务",
+              "page": 140,
+              "bookPage": 129,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.1.4",
+              "title": "SDN的基本概念",
+              "page": 142,
+              "bookPage": 131,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.1.5",
+              "title": "拥塞控制",
+              "page": 143,
+              "bookPage": 132,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.1.6",
+              "title": "本节习题精选",
+              "page": 143,
+              "bookPage": 132,
+              "kind": "exercise",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.1.7",
+              "title": "答案与解析",
+              "page": 146,
+              "bookPage": 135,
+              "kind": "answer",
+              "chapter": 4,
+              "star": false
+            }
+          ],
+          "guide": [
+            "网络层要跨越多条链路，区分控制路径与逐跳转发。",
+            "对比数据报与虚电路；解释路由、转发、SDN 与拥塞控制的职责。",
+            "数据报 虚电路 SDN 控制平面 数据平面 拥塞"
+          ],
+          "prereq": []
+        },
+        {
+          "id": "4.2",
+          "title": "IPv4",
+          "page": 148,
+          "bookPage": 137,
+          "kind": "topic",
+          "chapter": 4,
+          "star": false,
+          "children": [
+            {
+              "id": "4.2.1",
+              "title": "IPv4分组",
+              "page": 148,
+              "bookPage": 137,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false,
+              "focus": "IPv4 首部与分片",
+              "tip": "总长度含首部；片偏移以 8 字节为单位。每片有自己的首部，非末片数据长度需满足对齐要求。"
+            },
+            {
+              "id": "4.2.2",
+              "title": "IPv4地址",
+              "page": 150,
+              "bookPage": 139,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false,
+              "focus": "子网与 CIDR",
+              "tip": "用掩码求网络前缀；最长前缀匹配决定转发。主机数量题先检查题目对子网及地址类型的假设。"
+            },
+            {
+              "id": "4.2.3",
+              "title": "网络地址转换NAT",
+              "page": 155,
+              "bookPage": 144,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false,
+              "focus": "NAT",
+              "tip": "跟踪内外地址与端口映射，区分只转换地址的 NAT 与同时转换端口的 NAPT。"
+            },
+            {
+              "id": "4.2.4",
+              "title": "网络层转发分组的过程",
+              "page": 157,
+              "bookPage": 146,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false,
+              "focus": "逐跳转发",
+              "tip": "先判断目的是否本地直达，再查路由选下一跳；IP 目的地址与下一跳 MAC 地址承担不同职责。"
+            },
+            {
+              "id": "4.2.5",
+              "title": "地址解析协议（ARP）",
+              "page": 158,
+              "bookPage": 147,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false,
+              "focus": "ARP",
+              "tip": "ARP 解析同一链路内下一跳的 IPv4 地址；目的跨网段时通常解析默认网关的 MAC。"
+            },
+            {
+              "id": "4.2.6",
+              "title": "动态主机配置协议DHCP",
+              "page": 160,
+              "bookPage": 149,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false,
+              "focus": "DHCP",
+              "tip": "按 Discover、Offer、Request、ACK 梳理地址租用过程，注意广播与单播的具体条件。"
+            },
+            {
+              "id": "4.2.7",
+              "title": "网际控制报文协议ICMP",
+              "page": 161,
+              "bookPage": 150,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false,
+              "focus": "ICMP",
+              "tip": "分类理解差错报告与询问报文；结合 ping、traceroute 思考 TTL 与超时。"
+            },
+            {
+              "id": "4.2.8",
+              "title": "本节习题精选",
+              "page": 162,
+              "bookPage": 151,
+              "kind": "exercise",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.2.9",
+              "title": "答案与解析",
+              "page": 176,
+              "bookPage": 165,
+              "kind": "answer",
+              "chapter": 4,
+              "star": false
+            }
+          ],
+          "guide": [
+            "围绕“编址、分片、逐跳转发、辅助协议”组织 IPv4。",
+            "完成子网划分与最长前缀匹配，再画出跨网段发送时的 ARP 过程。",
+            "IPv4 CIDR VLSM 子网掩码 子网划分 最长前缀 分片 MTU ARP DHCP ICMP NAT"
+          ],
+          "prereq": [
+            "1.2",
+            "3.6",
+            "3.8"
+          ]
+        },
+        {
+          "id": "4.3",
+          "title": "IPv6",
+          "page": 192,
+          "bookPage": 181,
+          "kind": "topic",
+          "chapter": 4,
+          "star": false,
+          "children": [
+            {
+              "id": "4.3.1",
+              "title": "IPv6的特点",
+              "page": 192,
+              "bookPage": 181,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.3.2",
+              "title": "IPv6数据报的基本首部",
+              "page": 193,
+              "bookPage": 182,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.3.3",
+              "title": "IPv6地址",
+              "page": 194,
+              "bookPage": 183,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.3.4",
+              "title": "从IPv4向IPv6过渡",
+              "page": 195,
+              "bookPage": 184,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.3.5",
+              "title": "本节习题精选",
+              "page": 195,
+              "bookPage": 184,
+              "kind": "exercise",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.3.6",
+              "title": "答案与解析",
+              "page": 196,
+              "bookPage": 185,
+              "kind": "answer",
+              "chapter": 4,
+              "star": false
+            }
+          ],
+          "guide": [
+            "抓住 IPv6 首部、地址表达和过渡方式与 IPv4 的区别。",
+            "压缩与展开 IPv6 地址；解释双栈和隧道如何帮助过渡。",
+            "IPv6 双栈 隧道 首部 128位"
+          ],
+          "prereq": [
+            "4.2"
+          ]
+        },
+        {
+          "id": "4.4",
+          "title": "路由算法与路由协议",
+          "page": 197,
+          "bookPage": 186,
+          "kind": "topic",
+          "chapter": 4,
+          "star": false,
+          "children": [
+            {
+              "id": "4.4.1",
+              "title": "路由算法",
+              "page": 197,
+              "bookPage": 186,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false,
+              "focus": "路由算法",
+              "tip": "对比距离向量与链路状态信息；手动维护一次最短路径迭代表。"
+            },
+            {
+              "id": "4.4.2",
+              "title": "分层次的路由选择协议",
+              "page": 199,
+              "bookPage": 188,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.4.3",
+              "title": "路由信息协议",
+              "page": 199,
+              "bookPage": 188,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false,
+              "focus": "RIP",
+              "tip": "按邻居通告的距离向量更新表项，关注最大跳数、收敛和坏消息传播。"
+            },
+            {
+              "id": "4.4.4",
+              "title": "开放最短路径优先协议",
+              "page": 202,
+              "bookPage": 191,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false,
+              "focus": "OSPF",
+              "tip": "把链路状态泛洪、拓扑数据库和最短路径计算联系起来，理解区域划分。"
+            },
+            {
+              "id": "4.4.5",
+              "title": "边界网关协议",
+              "page": 204,
+              "bookPage": 193,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false,
+              "focus": "BGP",
+              "tip": "理解自治系统间的路径向量与策略选择，区分于单纯选择最少跳数。"
+            },
+            {
+              "id": "4.4.6",
+              "title": "本节习题精选",
+              "page": 207,
+              "bookPage": 196,
+              "kind": "exercise",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.4.7",
+              "title": "答案与解析",
+              "page": 214,
+              "bookPage": 203,
+              "kind": "answer",
+              "chapter": 4,
+              "star": false
+            }
+          ],
+          "guide": [
+            "先理解算法怎样得到路由，再比较协议交换什么信息。",
+            "手算一次距离向量更新与最短路径；比较 RIP、OSPF、BGP。",
+            "RIP OSPF BGP Dijkstra 距离向量 链路状态 自治系统 AS"
+          ],
+          "prereq": [
+            "4.1",
+            "4.2"
+          ]
+        },
+        {
+          "id": "4.5",
+          "title": "IP多播",
+          "page": 219,
+          "bookPage": 208,
+          "kind": "topic",
+          "chapter": 4,
+          "star": false,
+          "children": [
+            {
+              "id": "4.5.1",
+              "title": "多播的概念",
+              "page": 219,
+              "bookPage": 208,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.5.2",
+              "title": "IP多播地址",
+              "page": 220,
+              "bookPage": 209,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.5.3",
+              "title": "在局域网上进行硬件多播",
+              "page": 220,
+              "bookPage": 209,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.5.4",
+              "title": "IGMP与多播路由协议",
+              "page": 221,
+              "bookPage": 210,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.5.5",
+              "title": "本节习题精选",
+              "page": 221,
+              "bookPage": 210,
+              "kind": "exercise",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.5.6",
+              "title": "答案与解析",
+              "page": 222,
+              "bookPage": 211,
+              "kind": "answer",
+              "chapter": 4,
+              "star": false
+            }
+          ],
+          "guide": [
+            "按成员管理、地址映射、路由三个角度理解多播。",
+            "说明 IGMP 管理的范围，并判断一个多播 IP 如何映射到 MAC。",
+            "组播 多播 multicast IGMP D类地址"
+          ],
+          "prereq": [
+            "4.2"
+          ]
+        },
+        {
+          "id": "4.6",
+          "title": "移动IP",
+          "page": 223,
+          "bookPage": 212,
+          "kind": "topic",
+          "chapter": 4,
+          "star": false,
+          "children": [
+            {
+              "id": "4.6.1",
+              "title": "移动IP的概念",
+              "page": 223,
+              "bookPage": 212,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.6.2",
+              "title": "移动IP通信过程",
+              "page": 223,
+              "bookPage": 212,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.6.3",
+              "title": "本节习题精选",
+              "page": 224,
+              "bookPage": 213,
+              "kind": "exercise",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.6.4",
+              "title": "答案与解析",
+              "page": 224,
+              "bookPage": 213,
+              "kind": "answer",
+              "chapter": 4,
+              "star": false
+            }
+          ],
+          "guide": [
+            "区分主机的身份地址与移动后所在网络的位置。",
+            "画出归属代理、外部代理与移动主机的通信过程。",
+            "移动IP 归属代理 外部代理 转交地址 隧道"
+          ],
+          "prereq": [
+            "4.2"
+          ]
+        },
+        {
+          "id": "4.7",
+          "title": "网络层设备",
+          "page": 225,
+          "bookPage": 214,
+          "kind": "topic",
+          "chapter": 4,
+          "star": false,
+          "children": [
+            {
+              "id": "4.7.1",
+              "title": "冲突域和广播域",
+              "page": 225,
+              "bookPage": 214,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.7.2",
+              "title": "路由器的组成和功能",
+              "page": 225,
+              "bookPage": 214,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.7.3",
+              "title": "路由表与分组转发",
+              "page": 226,
+              "bookPage": 215,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.7.4",
+              "title": "本节习题精选",
+              "page": 227,
+              "bookPage": 216,
+              "kind": "exercise",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.7.5",
+              "title": "答案与解析",
+              "page": 230,
+              "bookPage": 219,
+              "kind": "answer",
+              "chapter": 4,
+              "star": false
+            }
+          ],
+          "guide": [
+            "将设备结构、转发表和域的划分联系起来。",
+            "对包含集线器、交换机、路由器的拓扑统计冲突域与广播域。",
+            "路由器 路由表 分组转发 冲突域 广播域"
+          ],
+          "prereq": [
+            "3.8",
+            "4.2",
+            "4.4"
+          ]
+        },
+        {
+          "id": "4.8",
+          "title": "本章小结及疑难点",
+          "page": 234,
+          "bookPage": 223,
+          "kind": "summary",
+          "chapter": 4,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "title": "第5章 传输层",
+      "page": 235,
+      "sections": [
+        {
+          "id": "5.1",
+          "title": "传输层提供的服务",
+          "page": 235,
+          "bookPage": 224,
+          "kind": "topic",
+          "chapter": 5,
+          "star": false,
+          "children": [
+            {
+              "id": "5.1.1",
+              "title": "传输层的功能",
+              "page": 235,
+              "bookPage": 224,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.1.2",
+              "title": "传输层的寻址与端口",
+              "page": 236,
+              "bookPage": 225,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.1.3",
+              "title": "无连接服务与面向连接服务",
+              "page": 237,
+              "bookPage": 226,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.1.4",
+              "title": "本节习题精选",
+              "page": 238,
+              "bookPage": 227,
+              "kind": "exercise",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.1.5",
+              "title": "答案与解析",
+              "page": 239,
+              "bookPage": 228,
+              "kind": "answer",
+              "chapter": 5,
+              "star": false
+            }
+          ],
+          "guide": [
+            "网络层连接主机，传输层把数据交给相应进程。",
+            "用 IP、端口和套接字说明一次端到端通信如何区分。",
+            "端口 socket 套接字 复用 分用 端到端"
+          ],
+          "prereq": [
+            "4.2"
+          ]
+        },
+        {
+          "id": "5.2",
+          "title": "UDP",
+          "page": 240,
+          "bookPage": 229,
+          "kind": "topic",
+          "chapter": 5,
+          "star": false,
+          "children": [
+            {
+              "id": "5.2.1",
+              "title": "UDP数据报",
+              "page": 240,
+              "bookPage": 229,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.2.2",
+              "title": "UDP检验",
+              "page": 241,
+              "bookPage": 230,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false,
+              "focus": "UDP 检验",
+              "tip": "伪首部只参与校验计算，不随 UDP 报文作为 UDP 首部发送；奇数字节需要补零参与求和。"
+            },
+            {
+              "id": "5.2.3",
+              "title": "本节习题精选",
+              "page": 242,
+              "bookPage": 231,
+              "kind": "exercise",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.2.4",
+              "title": "答案与解析",
+              "page": 244,
+              "bookPage": 233,
+              "kind": "answer",
+              "chapter": 5,
+              "star": false
+            }
+          ],
+          "guide": [
+            "理解 UDP 的无连接服务、报文边界与检验。",
+            "画出 UDP 首部并说明伪首部参与检验的作用。",
+            "UDP 伪首部 校验和 检验和 8字节"
+          ],
+          "prereq": [
+            "5.1"
+          ]
+        },
+        {
+          "id": "5.3",
+          "title": "TCP",
+          "page": 247,
+          "bookPage": 236,
+          "kind": "topic",
+          "chapter": 5,
+          "star": false,
+          "children": [
+            {
+              "id": "5.3.1",
+              "title": "TCP的特点",
+              "page": 247,
+              "bookPage": 236,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.3.2",
+              "title": "TCP报文段",
+              "page": 247,
+              "bookPage": 236,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false,
+              "focus": "TCP 字节序号",
+              "tip": "ACK 指向期望收到的下一个字节；SYN、FIN 各占一个序号，纯 ACK 不占序号。"
+            },
+            {
+              "id": "5.3.3",
+              "title": "TCP连接管理",
+              "page": 249,
+              "bookPage": 238,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false,
+              "focus": "TCP 连接管理",
+              "tip": "画出三次握手与连接释放的状态和序号；思考 TIME_WAIT 的作用及 FIN 的确认关系。"
+            },
+            {
+              "id": "5.3.4",
+              "title": "TCP可靠传输",
+              "page": 251,
+              "bookPage": 240,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false,
+              "focus": "TCP 可靠传输",
+              "tip": "按字节序号、累计确认、超时重传与快重传跟踪丢段场景，分清发送窗口与已发送未确认数据。"
+            },
+            {
+              "id": "5.3.5",
+              "title": "TCP流量控制",
+              "page": 253,
+              "bookPage": 242,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false,
+              "focus": "TCP 流量控制",
+              "tip": "接收窗口 rwnd 反映接收能力；可发送量还受 cwnd 与未确认数据约束。"
+            },
+            {
+              "id": "5.3.6",
+              "title": "TCP拥塞控制",
+              "page": 254,
+              "bookPage": 243,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false,
+              "focus": "TCP 拥塞控制",
+              "tip": "先确认题设的 TCP 算法，再跟踪 cwnd 与 ssthresh；区分超时和重复 ACK 触发后的变化。"
+            },
+            {
+              "id": "5.3.7",
+              "title": "本节习题精选",
+              "page": 257,
+              "bookPage": 246,
+              "kind": "exercise",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.3.8",
+              "title": "答案与解析",
+              "page": 267,
+              "bookPage": 256,
+              "kind": "answer",
+              "chapter": 5,
+              "star": false
+            }
+          ],
+          "guide": [
+            "以连接状态和字节序号为主线，串起 TCP 的可靠传输与控制。",
+            "画握手与挥手时间线；跟踪 seq、ack、rwnd、cwnd 和重传。",
+            "TCP 三次握手 四次挥手 TIME_WAIT MSS RTT RTO seq ack rwnd cwnd 慢开始 快重传 快恢复"
+          ],
+          "prereq": [
+            "3.4",
+            "5.1"
+          ]
+        },
+        {
+          "id": "5.4",
+          "title": "本章小结及疑难点",
+          "page": 276,
+          "bookPage": 265,
+          "kind": "summary",
+          "chapter": 5,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        }
+      ]
+    },
+    {
+      "id": "ch6",
+      "title": "第6章 应用层",
+      "page": 278,
+      "sections": [
+        {
+          "id": "6.1",
+          "title": "网络应用模型",
+          "page": 278,
+          "bookPage": 267,
+          "kind": "topic",
+          "chapter": 6,
+          "star": false,
+          "children": [
+            {
+              "id": "6.1.1",
+              "title": "客户/服务器模型",
+              "page": 278,
+              "bookPage": 267,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.1.2",
+              "title": "P2P模型",
+              "page": 279,
+              "bookPage": 268,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.1.3",
+              "title": "本节习题精选",
+              "page": 279,
+              "bookPage": 268,
+              "kind": "exercise",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.1.4",
+              "title": "答案与解析",
+              "page": 280,
+              "bookPage": 269,
+              "kind": "answer",
+              "chapter": 6,
+              "star": false
+            }
+          ],
+          "guide": [
+            "从谁发起请求、谁提供资源理解应用模型。",
+            "比较 C/S 与 P2P 的角色、资源压力和扩展方式。",
+            "C/S P2P 客户 服务器 对等"
+          ],
+          "prereq": []
+        },
+        {
+          "id": "6.2",
+          "title": "域名系统",
+          "page": 281,
+          "bookPage": 270,
+          "kind": "topic",
+          "chapter": 6,
+          "star": false,
+          "children": [
+            {
+              "id": "6.2.1",
+              "title": "层次域名空间",
+              "page": 281,
+              "bookPage": 270,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.2.2",
+              "title": "域名服务器",
+              "page": 282,
+              "bookPage": 271,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.2.3",
+              "title": "域名解析过程",
+              "page": 283,
+              "bookPage": 272,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false,
+              "focus": "DNS 解析",
+              "tip": "明确主机、本地域名服务器与权威服务器各向谁查询；缓存命中会改变报文数量和耗时。"
+            },
+            {
+              "id": "6.2.4",
+              "title": "本节习题精选",
+              "page": 284,
+              "bookPage": 273,
+              "kind": "exercise",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.2.5",
+              "title": "答案与解析",
+              "page": 286,
+              "bookPage": 275,
+              "kind": "answer",
+              "chapter": 6,
+              "star": false
+            }
+          ],
+          "guide": [
+            "用层次命名与多级服务器解释域名如何转成地址。",
+            "分别画出递归查询和迭代查询，标明缓存和查询发起者。",
+            "DNS 递归查询 迭代查询 根域名服务器 缓存"
+          ],
+          "prereq": [
+            "5.2",
+            "5.3"
+          ]
+        },
+        {
+          "id": "6.3",
+          "title": "文件传输协议",
+          "page": 288,
+          "bookPage": 277,
+          "kind": "topic",
+          "chapter": 6,
+          "star": false,
+          "children": [
+            {
+              "id": "6.3.1",
+              "title": "FTP的工作原理",
+              "page": 288,
+              "bookPage": 277,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.3.2",
+              "title": "控制连接与数据连接",
+              "page": 288,
+              "bookPage": 277,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false,
+              "focus": "FTP 双连接",
+              "tip": "控制连接通常持续整个会话；数据连接用于传输，主动与被动模式的发起方不同。"
+            },
+            {
+              "id": "6.3.3",
+              "title": "本节习题精选",
+              "page": 289,
+              "bookPage": 278,
+              "kind": "exercise",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.3.4",
+              "title": "答案与解析",
+              "page": 291,
+              "bookPage": 280,
+              "kind": "answer",
+              "chapter": 6,
+              "star": false
+            }
+          ],
+          "guide": [
+            "FTP 将控制命令和文件数据放在不同连接中。",
+            "画出控制连接与数据连接，区分主动与被动方式。",
+            "FTP 控制连接 数据连接 主动 被动 20 21"
+          ],
+          "prereq": [
+            "5.3"
+          ]
+        },
+        {
+          "id": "6.4",
+          "title": "电子邮件",
+          "page": 294,
+          "bookPage": 283,
+          "kind": "topic",
+          "chapter": 6,
+          "star": false,
+          "children": [
+            {
+              "id": "6.4.1",
+              "title": "电子邮件系统的组成结构",
+              "page": 294,
+              "bookPage": 283,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.4.2",
+              "title": "电子邮件格式与MIME",
+              "page": 295,
+              "bookPage": 284,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.4.3",
+              "title": "SMTP和POP3",
+              "page": 296,
+              "bookPage": 285,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false,
+              "focus": "邮件协议",
+              "tip": "SMTP 用于发送和转发邮件，POP3 用于接收；不要把 MIME 误当成独立的邮件传输协议。"
+            },
+            {
+              "id": "6.4.4",
+              "title": "本节习题精选",
+              "page": 297,
+              "bookPage": 286,
+              "kind": "exercise",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.4.5",
+              "title": "答案与解析",
+              "page": 299,
+              "bookPage": 288,
+              "kind": "answer",
+              "chapter": 6,
+              "star": false
+            }
+          ],
+          "guide": [
+            "按用户代理、邮件服务器、发送与接收协议串联邮件路径。",
+            "说明 SMTP、POP3 与 MIME 各负责哪一部分。",
+            "SMTP POP3 MIME 邮件 用户代理"
+          ],
+          "prereq": [
+            "5.3"
+          ]
+        },
+        {
+          "id": "6.5",
+          "title": "万维网",
+          "page": 300,
+          "bookPage": 289,
+          "kind": "topic",
+          "chapter": 6,
+          "star": false,
+          "children": [
+            {
+              "id": "6.5.1",
+              "title": "万维网的概念与组成结构",
+              "page": 300,
+              "bookPage": 289,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.5.2",
+              "title": "超文本传输协议",
+              "page": 301,
+              "bookPage": 290,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false,
+              "focus": "HTTP 时间线",
+              "tip": "按 DNS、TCP 建连、请求响应与对象传输逐项计时；明确并行、流水线、缓存及拥塞窗口假设。"
+            },
+            {
+              "id": "6.5.3",
+              "title": "本节习题精选",
+              "page": 306,
+              "bookPage": 295,
+              "kind": "exercise",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.5.4",
+              "title": "答案与解析",
+              "page": 309,
+              "bookPage": 298,
+              "kind": "answer",
+              "chapter": 6,
+              "star": false
+            }
+          ],
+          "guide": [
+            "把 URL、HTTP 交互和 TCP 连接管理串成页面访问过程。",
+            "对给定连接复用、RTT 和对象大小条件估算 HTTP 访问时间。",
+            "HTTP WWW URL 持续连接 非持续连接 RTT 流水线 Cookie 缓存"
+          ],
+          "prereq": [
+            "6.2",
+            "5.3"
+          ]
+        },
+        {
+          "id": "6.6",
+          "title": "本章小结及疑难点",
+          "page": 314,
+          "bookPage": 303,
+          "kind": "summary",
+          "chapter": 6,
+          "star": false,
+          "children": [],
+          "guide": [],
+          "prereq": []
+        }
+      ]
+    }
+  ],
+  "source": "2027 王道《计算机网络》考研复习指导（用户自行提供）",
+  "date": "2026-12-03"
+}

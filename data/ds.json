@@ -1,0 +1,2322 @@
+{
+  "subject": "数据结构",
+  "slug": "data-structures",
+  "english": "DATA STRUCTURES",
+  "offset": 11,
+  "pages": 403,
+  "chapterDescriptions": [
+    "概念与算法分析",
+    "线性数据怎样组织",
+    "受限操作与数组存储",
+    "字符串怎样匹配",
+    "层次关系怎样表达",
+    "关联关系怎样处理",
+    "怎样快速找到数据",
+    "怎样组织有序序列"
+  ],
+  "routes": [
+    [
+      "1.2",
+      "2.3",
+      "3.1",
+      "5.3"
+    ],
+    [
+      "6.2",
+      "6.3",
+      "6.4",
+      "7.3",
+      "8.6"
+    ]
+  ],
+  "title": "数据结构知识树",
+  "source": "2027 王道《数据结构》考研复习指导（用户自行提供）",
+  "pdf": "",
+  "chapters": [
+    {
+      "id": "ch1",
+      "title": "第1章 绪论",
+      "page": 12,
+      "sections": [
+        {
+          "id": "1.1",
+          "title": "数据结构的基本概念",
+          "page": 12,
+          "bookPage": 1,
+          "kind": "topic",
+          "chapter": 1,
+          "star": false,
+          "children": [
+            {
+              "id": "1.1.1",
+              "title": "基本概念和术语",
+              "page": 12,
+              "bookPage": 1,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.1.2",
+              "title": "数据结构三要素",
+              "page": 13,
+              "bookPage": 2,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.1.3",
+              "title": "本节试题精选",
+              "page": 14,
+              "bookPage": 3,
+              "kind": "exercise",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.1.4",
+              "title": "答案与解析",
+              "page": 15,
+              "bookPage": 4,
+              "kind": "answer",
+              "chapter": 1,
+              "star": false
+            }
+          ],
+          "guide": [
+            "从逻辑结构、存储结构和运算三个角度描述同一份数据。",
+            "举例区分数据元素与数据项，说明逻辑结构与存储方式能否一一对应。",
+            "逻辑结构 存储结构 数据元素 数据项 抽象数据类型 ADT"
+          ],
+          "prereq": []
+        },
+        {
+          "id": "1.2",
+          "title": "算法和算法评价",
+          "page": 15,
+          "bookPage": 4,
+          "kind": "topic",
+          "chapter": 1,
+          "star": false,
+          "children": [
+            {
+              "id": "1.2.1",
+              "title": "算法的基本概念",
+              "page": 15,
+              "bookPage": 4,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.2.2",
+              "title": "算法效率的度量",
+              "page": 16,
+              "bookPage": 5,
+              "kind": "topic",
+              "chapter": 1,
+              "star": false,
+              "focus": "复杂度分析",
+              "tip": "先选基本操作，计算次数随 n 的增长；空间复杂度计入递归栈，分清总存储与辅助存储。"
+            },
+            {
+              "id": "1.2.3",
+              "title": "本节试题精选",
+              "page": 17,
+              "bookPage": 6,
+              "kind": "exercise",
+              "chapter": 1,
+              "star": false
+            },
+            {
+              "id": "1.2.4",
+              "title": "答案与解析",
+              "page": 19,
+              "bookPage": 8,
+              "kind": "answer",
+              "chapter": 1,
+              "star": false
+            }
+          ],
+          "guide": [
+            "先明确算法的五个特性，再分析执行次数与额外空间。",
+            "对循环、嵌套循环和递归分别估算时间与空间复杂度。",
+            "时间复杂度 空间复杂度 大O 渐近分析 递归"
+          ],
+          "prereq": [
+            "1.1"
+          ]
+        },
+        {
+          "id": "1.review",
+          "title": "归纳总结",
+          "page": 22,
+          "bookPage": 11,
+          "kind": "summary",
+          "chapter": 1,
+          "children": [],
+          "guide": [],
+          "prereq": [],
+          "star": false
+        },
+        {
+          "id": "1.extend",
+          "title": "思维拓展",
+          "page": 23,
+          "bookPage": 12,
+          "kind": "summary",
+          "chapter": 1,
+          "children": [],
+          "guide": [],
+          "prereq": [],
+          "star": false
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "title": "第2章 线性表",
+      "page": 24,
+      "sections": [
+        {
+          "id": "2.1",
+          "title": "线性表的定义和基本操作",
+          "page": 24,
+          "bookPage": 13,
+          "kind": "topic",
+          "chapter": 2,
+          "star": false,
+          "children": [
+            {
+              "id": "2.1.1",
+              "title": "线性表的定义",
+              "page": 24,
+              "bookPage": 13,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.1.2",
+              "title": "线性表的基本操作",
+              "page": 25,
+              "bookPage": 14,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.1.3",
+              "title": "本节试题精选",
+              "page": 25,
+              "bookPage": 14,
+              "kind": "exercise",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.1.4",
+              "title": "答案与解析",
+              "page": 25,
+              "bookPage": 14,
+              "kind": "answer",
+              "chapter": 2,
+              "star": false
+            }
+          ],
+          "guide": [
+            "用位置关系与基本操作建立线性表的抽象定义。",
+            "区分按位查找与按值查找，并写出插入、删除的前置条件。",
+            "线性表 抽象操作 位序 下标"
+          ],
+          "prereq": []
+        },
+        {
+          "id": "2.2",
+          "title": "线性表的顺序表示",
+          "page": 26,
+          "bookPage": 15,
+          "kind": "topic",
+          "chapter": 2,
+          "star": false,
+          "children": [
+            {
+              "id": "2.2.1",
+              "title": "顺序表的定义",
+              "page": 26,
+              "bookPage": 15,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.2.2",
+              "title": "顺序表上基本操作的实现",
+              "page": 27,
+              "bookPage": 16,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false,
+              "focus": "位序与边界",
+              "tip": "明确位序从 1 还是 0 开始；插入前检查容量，删除前检查位置，避免移动范围多一位或少一位。"
+            },
+            {
+              "id": "2.2.3",
+              "title": "本节试题精选",
+              "page": 29,
+              "bookPage": 18,
+              "kind": "exercise",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.2.4",
+              "title": "答案与解析",
+              "page": 32,
+              "bookPage": 21,
+              "kind": "answer",
+              "chapter": 2,
+              "star": false
+            }
+          ],
+          "guide": [
+            "将逻辑位置映射到连续存储空间，分析元素移动的代价。",
+            "手写顺序表的插入、删除与查找，检查首尾位置和空表。",
+            "顺序表 插入 删除 静态分配 动态分配"
+          ],
+          "prereq": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "2.3",
+          "title": "线性表的链式表示",
+          "page": 41,
+          "bookPage": 30,
+          "kind": "topic",
+          "chapter": 2,
+          "star": false,
+          "children": [
+            {
+              "id": "2.3.1",
+              "title": "单链表的定义",
+              "page": 42,
+              "bookPage": 31,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.3.2",
+              "title": "单链表上基本操作的实现",
+              "page": 42,
+              "bookPage": 31,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false,
+              "focus": "指针修改顺序",
+              "tip": "先保存可能丢失的后继，再改链；区分头指针、头结点和首元结点，删除后处理释放。"
+            },
+            {
+              "id": "2.3.3",
+              "title": "双链表",
+              "page": 47,
+              "bookPage": 36,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.3.4",
+              "title": "循环链表",
+              "page": 48,
+              "bookPage": 37,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.3.5",
+              "title": "静态链表",
+              "page": 49,
+              "bookPage": 38,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.3.6",
+              "title": "顺序表和链表的比较",
+              "page": 49,
+              "bookPage": 38,
+              "kind": "topic",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.3.7",
+              "title": "本节试题精选",
+              "page": 50,
+              "bookPage": 39,
+              "kind": "exercise",
+              "chapter": 2,
+              "star": false
+            },
+            {
+              "id": "2.3.8",
+              "title": "答案与解析",
+              "page": 56,
+              "bookPage": 45,
+              "kind": "answer",
+              "chapter": 2,
+              "star": false
+            }
+          ],
+          "guide": [
+            "把每次链表修改画成指针变化，再比较各种链表的边界。",
+            "分别完成带头结点和不带头结点单链表的删除，说明时间复杂度。",
+            "单链表 双链表 循环链表 静态链表 头指针 头结点"
+          ],
+          "prereq": [
+            "2.1"
+          ]
+        },
+        {
+          "id": "2.review",
+          "title": "归纳总结",
+          "page": 73,
+          "bookPage": 62,
+          "kind": "summary",
+          "chapter": 2,
+          "children": [],
+          "guide": [],
+          "prereq": [],
+          "star": false
+        },
+        {
+          "id": "2.extend",
+          "title": "思维拓展",
+          "page": 73,
+          "bookPage": 62,
+          "kind": "summary",
+          "chapter": 2,
+          "children": [],
+          "guide": [],
+          "prereq": [],
+          "star": false
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "title": "第3章 栈、队列和数组",
+      "page": 74,
+      "sections": [
+        {
+          "id": "3.1",
+          "title": "栈",
+          "page": 74,
+          "bookPage": 63,
+          "kind": "topic",
+          "chapter": 3,
+          "star": false,
+          "children": [
+            {
+              "id": "3.1.1",
+              "title": "栈的基本概念",
+              "page": 74,
+              "bookPage": 63,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.1.2",
+              "title": "栈的顺序存储结构",
+              "page": 75,
+              "bookPage": 64,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.1.3",
+              "title": "栈的链式存储结构",
+              "page": 77,
+              "bookPage": 66,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.1.4",
+              "title": "本节试题精选",
+              "page": 78,
+              "bookPage": 67,
+              "kind": "exercise",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.1.5",
+              "title": "答案与解析",
+              "page": 80,
+              "bookPage": 69,
+              "kind": "answer",
+              "chapter": 3,
+              "star": false
+            }
+          ],
+          "guide": [
+            "围绕后进先出理解栈顶位置与存储约定。",
+            "按给定入栈序列判断出栈序列是否合法，手写入栈与出栈。",
+            "LIFO 栈顶 顺序栈 链栈 共享栈"
+          ],
+          "prereq": [
+            "2.2",
+            "2.3"
+          ]
+        },
+        {
+          "id": "3.2",
+          "title": "队列",
+          "page": 87,
+          "bookPage": 76,
+          "kind": "topic",
+          "chapter": 3,
+          "star": false,
+          "children": [
+            {
+              "id": "3.2.1",
+              "title": "队列的基本概念",
+              "page": 87,
+              "bookPage": 76,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.2.2",
+              "title": "队列的顺序存储结构",
+              "page": 87,
+              "bookPage": 76,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "循环队列",
+              "tip": "留一个空单元时，队满常用 (rear+1)%MaxSize==front；长度为 (rear-front+MaxSize)%MaxSize，须与指针约定配套。"
+            },
+            {
+              "id": "3.2.3",
+              "title": "队列的链式存储结构",
+              "page": 90,
+              "bookPage": 79,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.2.4",
+              "title": "双端队列",
+              "page": 91,
+              "bookPage": 80,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.2.5",
+              "title": "本节试题精选",
+              "page": 93,
+              "bookPage": 82,
+              "kind": "exercise",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.2.6",
+              "title": "答案与解析",
+              "page": 95,
+              "bookPage": 84,
+              "kind": "answer",
+              "chapter": 3,
+              "star": false
+            }
+          ],
+          "guide": [
+            "围绕先进先出理解队头、队尾和循环存储。",
+            "在指定 front、rear 定义下写出循环队列判空、判满和长度公式。",
+            "FIFO 循环队列 双端队列 链队"
+          ],
+          "prereq": [
+            "2.2",
+            "2.3"
+          ]
+        },
+        {
+          "id": "3.3",
+          "title": "栈和队列的应用",
+          "page": 101,
+          "bookPage": 90,
+          "kind": "topic",
+          "chapter": 3,
+          "star": false,
+          "children": [
+            {
+              "id": "3.3.1",
+              "title": "栈在括号匹配中的应用",
+              "page": 101,
+              "bookPage": 90,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.3.2",
+              "title": "栈在表达式求值中的应用",
+              "page": 101,
+              "bookPage": 90,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.3.3",
+              "title": "栈在递归中的应用",
+              "page": 103,
+              "bookPage": 92,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.3.4",
+              "title": "队列在层次遍历中的应用",
+              "page": 104,
+              "bookPage": 93,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.3.5",
+              "title": "队列在计算机系统中的应用",
+              "page": 105,
+              "bookPage": 94,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.3.6",
+              "title": "本节试题精选",
+              "page": 105,
+              "bookPage": 94,
+              "kind": "exercise",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.3.7",
+              "title": "答案与解析",
+              "page": 107,
+              "bookPage": 96,
+              "kind": "answer",
+              "chapter": 3,
+              "star": false
+            }
+          ],
+          "guide": [
+            "用栈保存尚未完成的任务，用队列安排按层推进的任务。",
+            "完成一次中缀转后缀及求值，并解释递归调用栈与层次遍历队列。",
+            "括号匹配 中缀 后缀 表达式 递归 层次遍历"
+          ],
+          "prereq": [
+            "3.1",
+            "3.2"
+          ]
+        },
+        {
+          "id": "3.4",
+          "title": "数组和特殊矩阵",
+          "page": 111,
+          "bookPage": 100,
+          "kind": "topic",
+          "chapter": 3,
+          "star": false,
+          "children": [
+            {
+              "id": "3.4.1",
+              "title": "数组的定义",
+              "page": 111,
+              "bookPage": 100,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.4.2",
+              "title": "数组的存储结构",
+              "page": 112,
+              "bookPage": 101,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.4.3",
+              "title": "特殊矩阵的压缩存储",
+              "page": 112,
+              "bookPage": 101,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false,
+              "focus": "压缩存储",
+              "tip": "先统计目标元素前有多少个被存储元素，再加行内偏移；特别检查数组起始下标。"
+            },
+            {
+              "id": "3.4.4",
+              "title": "稀疏矩阵",
+              "page": 114,
+              "bookPage": 103,
+              "kind": "topic",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.4.5",
+              "title": "本节试题精选",
+              "page": 115,
+              "bookPage": 104,
+              "kind": "exercise",
+              "chapter": 3,
+              "star": false
+            },
+            {
+              "id": "3.4.6",
+              "title": "答案与解析",
+              "page": 116,
+              "bookPage": 105,
+              "kind": "answer",
+              "chapter": 3,
+              "star": false
+            }
+          ],
+          "guide": [
+            "由数组下标推导地址，再压缩有规律或稀疏的矩阵。",
+            "在给定下标起点和存储次序下推导三角矩阵元素的压缩下标。",
+            "行优先 列优先 对称矩阵 三角矩阵 三对角 稀疏矩阵"
+          ],
+          "prereq": [
+            "2.2"
+          ]
+        },
+        {
+          "id": "3.review",
+          "title": "归纳总结",
+          "page": 119,
+          "bookPage": 108,
+          "kind": "summary",
+          "chapter": 3,
+          "children": [],
+          "guide": [],
+          "prereq": [],
+          "star": false
+        },
+        {
+          "id": "3.extend",
+          "title": "思维拓展",
+          "page": 119,
+          "bookPage": 108,
+          "kind": "summary",
+          "chapter": 3,
+          "children": [],
+          "guide": [],
+          "prereq": [],
+          "star": false
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "title": "第4章 串",
+      "page": 120,
+      "sections": [
+        {
+          "id": "4.1",
+          "title": "串的定义和实现",
+          "page": 120,
+          "bookPage": 109,
+          "kind": "topic",
+          "chapter": 4,
+          "star": true,
+          "children": [
+            {
+              "id": "4.1.1",
+              "title": "串的定义",
+              "page": 120,
+              "bookPage": 109,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.1.2",
+              "title": "串的基本操作",
+              "page": 121,
+              "bookPage": 110,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.1.3",
+              "title": "串的存储结构",
+              "page": 121,
+              "bookPage": 110,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            }
+          ],
+          "guide": [
+            "把串作为有顺序的字符序列，理解长度、子串与存储方式。",
+            "比较定长、堆分配和块链存储，并区分空串与空格串。",
+            "串 子串 空串 定长顺序存储 堆分配"
+          ],
+          "prereq": []
+        },
+        {
+          "id": "4.2",
+          "title": "串的模式匹配",
+          "page": 122,
+          "bookPage": 111,
+          "kind": "topic",
+          "chapter": 4,
+          "star": false,
+          "children": [
+            {
+              "id": "4.2.1",
+              "title": "简单的模式匹配算法",
+              "page": 122,
+              "bookPage": 111,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.2.2",
+              "title": "串的模式匹配算法——KMP算法",
+              "page": 123,
+              "bookPage": 112,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false,
+              "focus": "KMP 回退",
+              "tip": "next 的数值依赖下标与哨兵约定；不要混用从 0、从 1 开始的表。失配时主串指针通常不回退。"
+            },
+            {
+              "id": "4.2.3",
+              "title": "KMP算法的进一步优化",
+              "page": 128,
+              "bookPage": 117,
+              "kind": "topic",
+              "chapter": 4,
+              "star": false,
+              "focus": "nextval",
+              "tip": "优化的是重复比较的情况，先掌握 next 再推导 nextval；按书中的约定逐项计算。"
+            },
+            {
+              "id": "4.2.4",
+              "title": "本节试题精选",
+              "page": 129,
+              "bookPage": 118,
+              "kind": "exercise",
+              "chapter": 4,
+              "star": false
+            },
+            {
+              "id": "4.2.5",
+              "title": "答案与解析",
+              "page": 130,
+              "bookPage": 119,
+              "kind": "answer",
+              "chapter": 4,
+              "star": false
+            }
+          ],
+          "guide": [
+            "从匹配失败后复用前缀信息理解 KMP。",
+            "按原书下标约定构造 next 与 nextval，并模拟一次失配回退。",
+            "KMP next nextval 前缀 后缀 模式匹配"
+          ],
+          "prereq": [
+            "4.1",
+            "1.2"
+          ]
+        },
+        {
+          "id": "4.review",
+          "title": "归纳总结",
+          "page": 134,
+          "bookPage": 123,
+          "kind": "summary",
+          "chapter": 4,
+          "children": [],
+          "guide": [],
+          "prereq": [],
+          "star": false
+        },
+        {
+          "id": "4.extend",
+          "title": "思维拓展",
+          "page": 134,
+          "bookPage": 123,
+          "kind": "summary",
+          "chapter": 4,
+          "children": [],
+          "guide": [],
+          "prereq": [],
+          "star": false
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "title": "第5章 树与二叉树",
+      "page": 135,
+      "sections": [
+        {
+          "id": "5.1",
+          "title": "树的基本概念",
+          "page": 135,
+          "bookPage": 124,
+          "kind": "topic",
+          "chapter": 5,
+          "star": false,
+          "children": [
+            {
+              "id": "5.1.1",
+              "title": "树的定义",
+              "page": 135,
+              "bookPage": 124,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.1.2",
+              "title": "基本术语",
+              "page": 136,
+              "bookPage": 125,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.1.3",
+              "title": "树的性质",
+              "page": 137,
+              "bookPage": 126,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.1.4",
+              "title": "本节试题精选",
+              "page": 137,
+              "bookPage": 126,
+              "kind": "exercise",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.1.5",
+              "title": "答案与解析",
+              "page": 138,
+              "bookPage": 127,
+              "kind": "answer",
+              "chapter": 5,
+              "star": false
+            }
+          ],
+          "guide": [
+            "从结点、边和层次关系推导树的基本性质。",
+            "用结点度数统计边数与叶结点，说明树高和层数约定。",
+            "树 根 叶子 度 高度 深度 森林"
+          ],
+          "prereq": []
+        },
+        {
+          "id": "5.2",
+          "title": "二叉树的概念",
+          "page": 140,
+          "bookPage": 129,
+          "kind": "topic",
+          "chapter": 5,
+          "star": false,
+          "children": [
+            {
+              "id": "5.2.1",
+              "title": "二叉树的定义及其主要特性",
+              "page": 140,
+              "bookPage": 129,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false,
+              "focus": "二叉树性质",
+              "tip": "非空二叉树有 n0=n2+1；完全二叉树的编号公式需先确认从 1 开始还是从 0 开始。"
+            },
+            {
+              "id": "5.2.2",
+              "title": "二叉树的存储结构",
+              "page": 142,
+              "bookPage": 131,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.2.3",
+              "title": "本节试题精选",
+              "page": 144,
+              "bookPage": 133,
+              "kind": "exercise",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.2.4",
+              "title": "答案与解析",
+              "page": 146,
+              "bookPage": 135,
+              "kind": "answer",
+              "chapter": 5,
+              "star": false
+            }
+          ],
+          "guide": [
+            "区分一般二叉树、满二叉树与完全二叉树。",
+            "在给定编号方式下求完全二叉树的父子位置，并验证结点数量关系。",
+            "二叉树 满二叉树 完全二叉树 n0 n2"
+          ],
+          "prereq": [
+            "5.1"
+          ]
+        },
+        {
+          "id": "5.3",
+          "title": "二叉树的遍历和线索二叉树",
+          "page": 151,
+          "bookPage": 140,
+          "kind": "topic",
+          "chapter": 5,
+          "star": false,
+          "children": [
+            {
+              "id": "5.3.1",
+              "title": "二叉树的遍历",
+              "page": 151,
+              "bookPage": 140,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false,
+              "focus": "遍历与重建",
+              "tip": "先序加中序、后序加中序在结点可区分时可唯一重建；先序加后序一般不能唯一确定。"
+            },
+            {
+              "id": "5.3.2",
+              "title": "线索二叉树",
+              "page": 154,
+              "bookPage": 143,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.3.3",
+              "title": "本节试题精选",
+              "page": 157,
+              "bookPage": 146,
+              "kind": "exercise",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.3.4",
+              "title": "答案与解析",
+              "page": 163,
+              "bookPage": 152,
+              "kind": "answer",
+              "chapter": 5,
+              "star": false
+            }
+          ],
+          "guide": [
+            "把遍历次序转成访问结点的时机，再理解空指针的线索化。",
+            "由两种遍历序列重建二叉树，并说明哪些组合不能唯一确定。",
+            "先序 中序 后序 层序 线索二叉树 递归 非递归"
+          ],
+          "prereq": [
+            "5.2",
+            "3.1",
+            "3.2"
+          ]
+        },
+        {
+          "id": "5.4",
+          "title": "树、森林",
+          "page": 179,
+          "bookPage": 168,
+          "kind": "topic",
+          "chapter": 5,
+          "star": false,
+          "children": [
+            {
+              "id": "5.4.1",
+              "title": "树的存储结构",
+              "page": 179,
+              "bookPage": 168,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.4.2",
+              "title": "树、森林与二叉树的转换",
+              "page": 181,
+              "bookPage": 170,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.4.3",
+              "title": "树和森林的遍历",
+              "page": 182,
+              "bookPage": 171,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.4.4",
+              "title": "本节试题精选",
+              "page": 183,
+              "bookPage": 172,
+              "kind": "exercise",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.4.5",
+              "title": "答案与解析",
+              "page": 186,
+              "bookPage": 175,
+              "kind": "answer",
+              "chapter": 5,
+              "star": false
+            }
+          ],
+          "guide": [
+            "通过孩子兄弟表示统一树、森林与二叉树的存储和遍历。",
+            "手工进行树与二叉树转换，核对转换前后的遍历对应关系。",
+            "双亲表示 孩子表示 孩子兄弟 森林转换"
+          ],
+          "prereq": [
+            "5.3"
+          ]
+        },
+        {
+          "id": "5.5",
+          "title": "树与二叉树的应用",
+          "page": 191,
+          "bookPage": 180,
+          "kind": "topic",
+          "chapter": 5,
+          "star": false,
+          "children": [
+            {
+              "id": "5.5.1",
+              "title": "哈夫曼树和哈夫曼编码",
+              "page": 191,
+              "bookPage": 180,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false,
+              "focus": "哈夫曼编码",
+              "tip": "每次合并最小的两个权值；WPL 是各叶权值乘路径长度之和，编码不唯一但最小 WPL 一致。"
+            },
+            {
+              "id": "5.5.2",
+              "title": "并查集",
+              "page": 194,
+              "bookPage": 183,
+              "kind": "topic",
+              "chapter": 5,
+              "star": false,
+              "focus": "并查集",
+              "tip": "根表示集合代表；路径压缩改变父指针以缩短后续查找，合并前应先寻找根。"
+            },
+            {
+              "id": "5.5.3",
+              "title": "本节试题精选",
+              "page": 196,
+              "bookPage": 185,
+              "kind": "exercise",
+              "chapter": 5,
+              "star": false
+            },
+            {
+              "id": "5.5.4",
+              "title": "答案与解析",
+              "page": 198,
+              "bookPage": 187,
+              "kind": "answer",
+              "chapter": 5,
+              "star": false
+            }
+          ],
+          "guide": [
+            "用树形结构解决最优编码与集合合并问题。",
+            "构造哈夫曼树计算 WPL，并模拟并查集的查找与合并。",
+            "哈夫曼 Huffman WPL 前缀编码 并查集 路径压缩"
+          ],
+          "prereq": [
+            "5.1"
+          ]
+        },
+        {
+          "id": "5.review",
+          "title": "归纳总结",
+          "page": 203,
+          "bookPage": 192,
+          "kind": "summary",
+          "chapter": 5,
+          "children": [],
+          "guide": [],
+          "prereq": [],
+          "star": false
+        },
+        {
+          "id": "5.extend",
+          "title": "思维拓展",
+          "page": 204,
+          "bookPage": 193,
+          "kind": "summary",
+          "chapter": 5,
+          "children": [],
+          "guide": [],
+          "prereq": [],
+          "star": false
+        }
+      ]
+    },
+    {
+      "id": "ch6",
+      "title": "第6章 图",
+      "page": 205,
+      "sections": [
+        {
+          "id": "6.1",
+          "title": "图的基本概念",
+          "page": 205,
+          "bookPage": 194,
+          "kind": "topic",
+          "chapter": 6,
+          "star": false,
+          "children": [
+            {
+              "id": "6.1.1",
+              "title": "图的定义",
+              "page": 205,
+              "bookPage": 194,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.1.2",
+              "title": "本节试题精选",
+              "page": 208,
+              "bookPage": 197,
+              "kind": "exercise",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.1.3",
+              "title": "答案与解析",
+              "page": 210,
+              "bookPage": 199,
+              "kind": "answer",
+              "chapter": 6,
+              "star": false
+            }
+          ],
+          "guide": [
+            "先确认有向或无向、边权及连通性，再讨论图算法。",
+            "给定顶点数与边数，判断度数关系以及连通图、树的适用条件。",
+            "有向图 无向图 度 连通 强连通 路径 回路"
+          ],
+          "prereq": []
+        },
+        {
+          "id": "6.2",
+          "title": "图的存储及基本操作",
+          "page": 212,
+          "bookPage": 201,
+          "kind": "topic",
+          "chapter": 6,
+          "star": false,
+          "children": [
+            {
+              "id": "6.2.1",
+              "title": "邻接矩阵法",
+              "page": 212,
+              "bookPage": 201,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.2.2",
+              "title": "邻接表法",
+              "page": 214,
+              "bookPage": 203,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.2.3",
+              "title": "十字链表",
+              "page": 215,
+              "bookPage": 204,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.2.4",
+              "title": "邻接多重表",
+              "page": 216,
+              "bookPage": 205,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.2.5",
+              "title": "图的基本操作",
+              "page": 217,
+              "bookPage": 206,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.2.6",
+              "title": "本节试题精选",
+              "page": 217,
+              "bookPage": 206,
+              "kind": "exercise",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.2.7",
+              "title": "答案与解析",
+              "page": 221,
+              "bookPage": 210,
+              "kind": "answer",
+              "chapter": 6,
+              "star": false
+            }
+          ],
+          "guide": [
+            "用同一张图比较各种存储结构的空间与访问代价。",
+            "画出邻接矩阵与邻接表，说明求入度、出度和遍历邻边的代价。",
+            "邻接矩阵 邻接表 十字链表 邻接多重表"
+          ],
+          "prereq": [
+            "6.1",
+            "2.3"
+          ]
+        },
+        {
+          "id": "6.3",
+          "title": "图的遍历",
+          "page": 225,
+          "bookPage": 214,
+          "kind": "topic",
+          "chapter": 6,
+          "star": false,
+          "children": [
+            {
+              "id": "6.3.1",
+              "title": "广度优先搜索",
+              "page": 225,
+              "bookPage": 214,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false,
+              "focus": "BFS",
+              "tip": "通常在入队时标记已访问，避免重复入队；无权图的 BFS 层数对应最少边数路径长度。"
+            },
+            {
+              "id": "6.3.2",
+              "title": "深度优先搜索",
+              "page": 228,
+              "bookPage": 217,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.3.3",
+              "title": "图的遍历与图的连通性",
+              "page": 229,
+              "bookPage": 218,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.3.4",
+              "title": "本节试题精选",
+              "page": 229,
+              "bookPage": 218,
+              "kind": "exercise",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.3.5",
+              "title": "答案与解析",
+              "page": 232,
+              "bookPage": 221,
+              "kind": "answer",
+              "chapter": 6,
+              "star": false
+            }
+          ],
+          "guide": [
+            "用访问标记避免重复，以队列或递归栈控制遍历顺序。",
+            "按指定邻接次序模拟 BFS、DFS，并处理非连通图。",
+            "BFS DFS 广度优先 深度优先 遍历树 连通分量"
+          ],
+          "prereq": [
+            "6.2",
+            "3.3"
+          ]
+        },
+        {
+          "id": "6.4",
+          "title": "图的应用",
+          "page": 237,
+          "bookPage": 226,
+          "kind": "topic",
+          "chapter": 6,
+          "star": false,
+          "children": [
+            {
+              "id": "6.4.1",
+              "title": "最小生成树",
+              "page": 237,
+              "bookPage": 226,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false,
+              "focus": "最小生成树",
+              "tip": "Prim 以顶点扩展，Kruskal 以边排序并判环；不要把最小生成树当作单源最短路径树。"
+            },
+            {
+              "id": "6.4.2",
+              "title": "最短路径",
+              "page": 239,
+              "bookPage": 228,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false,
+              "focus": "最短路径",
+              "tip": "Dijkstra 通常要求边权非负；Floyd 可处理负边，但最短路需排除负权回路带来的无界情况。"
+            },
+            {
+              "id": "6.4.3",
+              "title": "有向无环图描述表达式",
+              "page": 243,
+              "bookPage": 232,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.4.4",
+              "title": "拓扑排序",
+              "page": 243,
+              "bookPage": 232,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.4.5",
+              "title": "关键路径",
+              "page": 245,
+              "bookPage": 234,
+              "kind": "topic",
+              "chapter": 6,
+              "star": false,
+              "focus": "关键路径",
+              "tip": "先正向求最早事件时间，再逆向求最迟事件时间；关键活动无余量，可能存在多条关键路径。"
+            },
+            {
+              "id": "6.4.6",
+              "title": "本节试题精选",
+              "page": 248,
+              "bookPage": 237,
+              "kind": "exercise",
+              "chapter": 6,
+              "star": false
+            },
+            {
+              "id": "6.4.7",
+              "title": "答案与解析",
+              "page": 257,
+              "bookPage": 246,
+              "kind": "answer",
+              "chapter": 6,
+              "star": false
+            }
+          ],
+          "guide": [
+            "根据问题目标选择生成树、最短路或 DAG 算法。",
+            "手算最小生成树、最短路、拓扑序与关键路径，并标出每种算法的条件。",
+            "Prim Kruskal Dijkstra Floyd 拓扑排序 AOV AOE 关键路径"
+          ],
+          "prereq": [
+            "6.3",
+            "5.5"
+          ]
+        },
+        {
+          "id": "6.review",
+          "title": "归纳总结",
+          "page": 273,
+          "bookPage": 262,
+          "kind": "summary",
+          "chapter": 6,
+          "children": [],
+          "guide": [],
+          "prereq": [],
+          "star": false
+        },
+        {
+          "id": "6.extend",
+          "title": "思维拓展",
+          "page": 274,
+          "bookPage": 263,
+          "kind": "summary",
+          "chapter": 6,
+          "children": [],
+          "guide": [],
+          "prereq": [],
+          "star": false
+        }
+      ],
+      "originalBookmarkPage": 206
+    },
+    {
+      "id": "ch7",
+      "title": "第7章 查找",
+      "page": 275,
+      "sections": [
+        {
+          "id": "7.1",
+          "title": "查找的基本概念",
+          "page": 275,
+          "bookPage": 264,
+          "kind": "topic",
+          "chapter": 7,
+          "star": false,
+          "children": [
+            {
+              "id": "7.1.core",
+              "label": "7.1 查找的基本概念（整节）",
+              "title": "查找的基本概念",
+              "page": 275,
+              "bookPage": 264,
+              "kind": "topic",
+              "chapter": 7,
+              "star": false,
+              "synthetic": true,
+              "tip": "说明静态与动态查找表的区别，并写出平均查找长度的含义。"
+            }
+          ],
+          "guide": [
+            "先确定查找对象、关键字与成功或失败的评价指标。",
+            "说明静态与动态查找表的区别，并写出平均查找长度的含义。",
+            "查找 关键字 ASL 成功 失败 静态 动态"
+          ],
+          "prereq": []
+        },
+        {
+          "id": "7.2",
+          "title": "顺序查找和折半查找",
+          "page": 276,
+          "bookPage": 265,
+          "kind": "topic",
+          "chapter": 7,
+          "star": false,
+          "children": [
+            {
+              "id": "7.2.1",
+              "title": "顺序查找",
+              "page": 276,
+              "bookPage": 265,
+              "kind": "topic",
+              "chapter": 7,
+              "star": false
+            },
+            {
+              "id": "7.2.2",
+              "title": "折半查找",
+              "page": 278,
+              "bookPage": 267,
+              "kind": "topic",
+              "chapter": 7,
+              "star": false
+            },
+            {
+              "id": "7.2.3",
+              "title": "分块查找",
+              "page": 279,
+              "bookPage": 268,
+              "kind": "topic",
+              "chapter": 7,
+              "star": false
+            },
+            {
+              "id": "7.2.4",
+              "title": "本节试题精选",
+              "page": 280,
+              "bookPage": 269,
+              "kind": "exercise",
+              "chapter": 7,
+              "star": false
+            },
+            {
+              "id": "7.2.5",
+              "title": "答案与解析",
+              "page": 283,
+              "bookPage": 272,
+              "kind": "answer",
+              "chapter": 7,
+              "star": false
+            }
+          ],
+          "guide": [
+            "比较逐个检查、有序折半和分块索引三种查找方式。",
+            "构造折半查找判定树，分别计算成功与失败的平均查找长度。",
+            "顺序查找 折半查找 二分 分块查找 ASL"
+          ],
+          "prereq": [
+            "7.1"
+          ]
+        },
+        {
+          "id": "7.3",
+          "title": "树形查找",
+          "page": 289,
+          "bookPage": 278,
+          "kind": "topic",
+          "chapter": 7,
+          "star": false,
+          "children": [
+            {
+              "id": "7.3.1",
+              "title": "二叉排序树（BST）",
+              "page": 289,
+              "bookPage": 278,
+              "kind": "topic",
+              "chapter": 7,
+              "star": false
+            },
+            {
+              "id": "7.3.2",
+              "title": "平衡二叉树",
+              "page": 293,
+              "bookPage": 282,
+              "kind": "topic",
+              "chapter": 7,
+              "star": false,
+              "focus": "AVL 调整",
+              "tip": "从失衡结点到插入位置判断 LL、RR、LR、RL；旋转后核对中序次序不变。"
+            },
+            {
+              "id": "7.3.3",
+              "title": "红黑树",
+              "page": 297,
+              "bookPage": 286,
+              "kind": "topic",
+              "chapter": 7,
+              "star": false
+            },
+            {
+              "id": "7.3.4",
+              "title": "本节试题精选",
+              "page": 302,
+              "bookPage": 291,
+              "kind": "exercise",
+              "chapter": 7,
+              "star": false
+            },
+            {
+              "id": "7.3.5",
+              "title": "答案与解析",
+              "page": 306,
+              "bookPage": 295,
+              "kind": "answer",
+              "chapter": 7,
+              "star": false
+            }
+          ],
+          "guide": [
+            "从二叉排序树的有序性理解平衡调整与查找效率。",
+            "模拟 BST 插入删除、AVL 旋转，并核对红黑树的性质。",
+            "BST AVL 平衡因子 LL RR LR RL 红黑树"
+          ],
+          "prereq": [
+            "5.3",
+            "7.1"
+          ]
+        },
+        {
+          "id": "7.4",
+          "title": "B树 和B+树",
+          "page": 315,
+          "bookPage": 304,
+          "kind": "topic",
+          "chapter": 7,
+          "star": false,
+          "children": [
+            {
+              "id": "7.4.1",
+              "title": "B树及其基本操作",
+              "page": 316,
+              "bookPage": 305,
+              "kind": "topic",
+              "chapter": 7,
+              "star": false,
+              "focus": "B 树操作",
+              "tip": "先固定阶数与结点关键字上下界；分裂提升中间关键字，删除时检查借位和合并。"
+            },
+            {
+              "id": "7.4.2",
+              "title": "B+树的基本概念",
+              "page": 319,
+              "bookPage": 308,
+              "kind": "topic",
+              "chapter": 7,
+              "star": false
+            },
+            {
+              "id": "7.4.3",
+              "title": "本节试题精选",
+              "page": 320,
+              "bookPage": 309,
+              "kind": "exercise",
+              "chapter": 7,
+              "star": false
+            },
+            {
+              "id": "7.4.4",
+              "title": "答案与解析",
+              "page": 322,
+              "bookPage": 311,
+              "kind": "answer",
+              "chapter": 7,
+              "star": false
+            }
+          ],
+          "guide": [
+            "通过多路平衡树减少树高，分清 B 树与 B+ 树的结点含义。",
+            "按给定阶数执行 B 树插入分裂或删除合并，画出 B+ 树叶链。",
+            "B树 B+树 多路查找 分裂 合并 阶数"
+          ],
+          "prereq": [
+            "7.3"
+          ]
+        },
+        {
+          "id": "7.5",
+          "title": "散列（Hash）表",
+          "page": 328,
+          "bookPage": 317,
+          "kind": "topic",
+          "chapter": 7,
+          "star": false,
+          "children": [
+            {
+              "id": "7.5.1",
+              "title": "散列表的基本概念",
+              "page": 328,
+              "bookPage": 317,
+              "kind": "topic",
+              "chapter": 7,
+              "star": false
+            },
+            {
+              "id": "7.5.2",
+              "title": "散列函数的构造方法",
+              "page": 329,
+              "bookPage": 318,
+              "kind": "topic",
+              "chapter": 7,
+              "star": false
+            },
+            {
+              "id": "7.5.3",
+              "title": "处理冲突的方法",
+              "page": 329,
+              "bookPage": 318,
+              "kind": "topic",
+              "chapter": 7,
+              "star": false
+            },
+            {
+              "id": "7.5.4",
+              "title": "散列查找及性能分析的应用",
+              "page": 331,
+              "bookPage": 320,
+              "kind": "topic",
+              "chapter": 7,
+              "star": false,
+              "focus": "散列 ASL",
+              "tip": "成功与失败查找的起点和终止条件不同；开放定址失败需探测到可确认不存在的位置。"
+            },
+            {
+              "id": "7.5.5",
+              "title": "本节试题精选",
+              "page": 332,
+              "bookPage": 321,
+              "kind": "exercise",
+              "chapter": 7,
+              "star": false
+            },
+            {
+              "id": "7.5.6",
+              "title": "答案与解析",
+              "page": 335,
+              "bookPage": 324,
+              "kind": "answer",
+              "chapter": 7,
+              "star": false
+            }
+          ],
+          "guide": [
+            "把关键字映射到地址，再分析冲突处理对探测次数的影响。",
+            "构建给定装填因子的散列表，计算成功与失败查找的 ASL。",
+            "Hash 哈希 散列 装填因子 线性探测 平方探测 拉链法"
+          ],
+          "prereq": [
+            "7.1"
+          ]
+        },
+        {
+          "id": "7.review",
+          "title": "归纳总结",
+          "page": 341,
+          "bookPage": 330,
+          "kind": "summary",
+          "chapter": 7,
+          "children": [],
+          "guide": [],
+          "prereq": [],
+          "star": false
+        },
+        {
+          "id": "7.extend",
+          "title": "思维拓展",
+          "page": 341,
+          "bookPage": 330,
+          "kind": "summary",
+          "chapter": 7,
+          "children": [],
+          "guide": [],
+          "prereq": [],
+          "star": false
+        }
+      ]
+    },
+    {
+      "id": "ch8",
+      "title": "第8章 排序",
+      "page": 342,
+      "sections": [
+        {
+          "id": "8.1",
+          "title": "排序的基本概念",
+          "page": 342,
+          "bookPage": 331,
+          "kind": "topic",
+          "chapter": 8,
+          "star": false,
+          "children": [
+            {
+              "id": "8.1.1",
+              "title": "排序的定义",
+              "page": 342,
+              "bookPage": 331,
+              "kind": "topic",
+              "chapter": 8,
+              "star": false
+            },
+            {
+              "id": "8.1.2",
+              "title": "本节试题精选",
+              "page": 343,
+              "bookPage": 332,
+              "kind": "exercise",
+              "chapter": 8,
+              "star": false
+            },
+            {
+              "id": "8.1.3",
+              "title": "答案与解析",
+              "page": 343,
+              "bookPage": 332,
+              "kind": "answer",
+              "chapter": 8,
+              "star": false
+            }
+          ],
+          "guide": [
+            "按稳定性、比较与移动次数和存储位置认识排序。",
+            "对含重复关键字的序列说明稳定排序的含义。",
+            "稳定性 内部排序 外部排序 关键字"
+          ],
+          "prereq": []
+        },
+        {
+          "id": "8.2",
+          "title": "插入排序",
+          "page": 344,
+          "bookPage": 333,
+          "kind": "topic",
+          "chapter": 8,
+          "star": false,
+          "children": [
+            {
+              "id": "8.2.1",
+              "title": "直接插入排序",
+              "page": 344,
+              "bookPage": 333,
+              "kind": "topic",
+              "chapter": 8,
+              "star": false
+            },
+            {
+              "id": "8.2.2",
+              "title": "折半插入排序",
+              "page": 345,
+              "bookPage": 334,
+              "kind": "topic",
+              "chapter": 8,
+              "star": false
+            },
+            {
+              "id": "8.2.3",
+              "title": "希尔排序",
+              "page": 346,
+              "bookPage": 335,
+              "kind": "topic",
+              "chapter": 8,
+              "star": false
+            },
+            {
+              "id": "8.2.4",
+              "title": "本节试题精选",
+              "page": 347,
+              "bookPage": 336,
+              "kind": "exercise",
+              "chapter": 8,
+              "star": false
+            },
+            {
+              "id": "8.2.5",
+              "title": "答案与解析",
+              "page": 349,
+              "bookPage": 338,
+              "kind": "answer",
+              "chapter": 8,
+              "star": false
+            }
+          ],
+          "guide": [
+            "从有序前缀逐步扩展理解插入排序与增量分组。",
+            "逐趟模拟直接插入、折半插入和希尔排序，比较移动次数。",
+            "直接插入 折半插入 希尔 增量"
+          ],
+          "prereq": [
+            "8.1"
+          ]
+        },
+        {
+          "id": "8.3",
+          "title": "交换排序",
+          "page": 351,
+          "bookPage": 340,
+          "kind": "topic",
+          "chapter": 8,
+          "star": false,
+          "children": [
+            {
+              "id": "8.3.1",
+              "title": "冒泡排序",
+              "page": 351,
+              "bookPage": 340,
+              "kind": "topic",
+              "chapter": 8,
+              "star": false
+            },
+            {
+              "id": "8.3.2",
+              "title": "快速排序",
+              "page": 352,
+              "bookPage": 341,
+              "kind": "topic",
+              "chapter": 8,
+              "star": false,
+              "focus": "快速排序",
+              "tip": "一趟划分只保证枢轴两侧满足大小关系；平均 O(n log n)，最坏 O(n²)，空间还需计入递归栈。"
+            },
+            {
+              "id": "8.3.3",
+              "title": "本节试题精选",
+              "page": 355,
+              "bookPage": 344,
+              "kind": "exercise",
+              "chapter": 8,
+              "star": false
+            },
+            {
+              "id": "8.3.4",
+              "title": "答案与解析",
+              "page": 357,
+              "bookPage": 346,
+              "kind": "answer",
+              "chapter": 8,
+              "star": false
+            }
+          ],
+          "guide": [
+            "比较相邻交换与基于枢轴的划分。",
+            "按指定枢轴规则完成快速排序的一趟划分，并构造最坏输入。",
+            "冒泡 快速排序 quicksort 枢轴 partition"
+          ],
+          "prereq": [
+            "8.1",
+            "1.2"
+          ]
+        },
+        {
+          "id": "8.4",
+          "title": "选择排序",
+          "page": 362,
+          "bookPage": 351,
+          "kind": "topic",
+          "chapter": 8,
+          "star": false,
+          "children": [
+            {
+              "id": "8.4.1",
+              "title": "简单选择排序",
+              "page": 362,
+              "bookPage": 351,
+              "kind": "topic",
+              "chapter": 8,
+              "star": false
+            },
+            {
+              "id": "8.4.2",
+              "title": "堆排序",
+              "page": 362,
+              "bookPage": 351,
+              "kind": "topic",
+              "chapter": 8,
+              "star": false,
+              "focus": "堆排序",
+              "tip": "建堆可在 O(n) 时间完成；单次调整 O(log n)，整体 O(n log n)，通常不稳定。"
+            },
+            {
+              "id": "8.4.3",
+              "title": "本节试题精选",
+              "page": 365,
+              "bookPage": 354,
+              "kind": "exercise",
+              "chapter": 8,
+              "star": false
+            },
+            {
+              "id": "8.4.4",
+              "title": "答案与解析",
+              "page": 368,
+              "bookPage": 357,
+              "kind": "answer",
+              "chapter": 8,
+              "star": false
+            }
+          ],
+          "guide": [
+            "从选择极值理解简单选择与堆调整。",
+            "建立大根堆并完成一次删除堆顶，核对筛选方向。",
+            "选择排序 堆排序 heap 大根堆 小根堆"
+          ],
+          "prereq": [
+            "5.2",
+            "8.1"
+          ]
+        },
+        {
+          "id": "8.5",
+          "title": "归并排序、基数排序和计数排序",
+          "page": 374,
+          "bookPage": 363,
+          "kind": "topic",
+          "chapter": 8,
+          "star": false,
+          "children": [
+            {
+              "id": "8.5.1",
+              "title": "归并排序",
+              "page": 374,
+              "bookPage": 363,
+              "kind": "topic",
+              "chapter": 8,
+              "star": false,
+              "focus": "归并排序",
+              "tip": "数组的典型两路归并时间 O(n log n)，需 O(n) 辅助空间；相等时先取左侧可保持稳定。"
+            },
+            {
+              "id": "8.5.2",
+              "title": "基数排序",
+              "page": 376,
+              "bookPage": 365,
+              "kind": "topic",
+              "chapter": 8,
+              "star": false
+            },
+            {
+              "id": "8.5.3",
+              "title": "计数排序",
+              "page": 377,
+              "bookPage": 366,
+              "kind": "topic",
+              "chapter": 8,
+              "star": true
+            },
+            {
+              "id": "8.5.4",
+              "title": "本节试题精选",
+              "page": 378,
+              "bookPage": 367,
+              "kind": "exercise",
+              "chapter": 8,
+              "star": false
+            },
+            {
+              "id": "8.5.5",
+              "title": "答案与解析",
+              "page": 381,
+              "bookPage": 370,
+              "kind": "answer",
+              "chapter": 8,
+              "star": false
+            }
+          ],
+          "guide": [
+            "区分比较合并与按关键字分配统计的排序。",
+            "完成两路归并及 LSD 基数分配收集，分析辅助空间与稳定性。",
+            "归并 merge 基数 radix 计数排序 LSD MSD"
+          ],
+          "prereq": [
+            "8.1"
+          ]
+        },
+        {
+          "id": "8.6",
+          "title": "各种内部排序算法的比较及应用",
+          "page": 384,
+          "bookPage": 373,
+          "kind": "topic",
+          "chapter": 8,
+          "star": false,
+          "children": [
+            {
+              "id": "8.6.1",
+              "title": "内部排序算法的比较",
+              "page": 384,
+              "bookPage": 373,
+              "kind": "topic",
+              "chapter": 8,
+              "star": false
+            },
+            {
+              "id": "8.6.2",
+              "title": "内部排序算法的应用",
+              "page": 385,
+              "bookPage": 374,
+              "kind": "topic",
+              "chapter": 8,
+              "star": false
+            },
+            {
+              "id": "8.6.3",
+              "title": "本节试题精选",
+              "page": 385,
+              "bookPage": 374,
+              "kind": "exercise",
+              "chapter": 8,
+              "star": false
+            },
+            {
+              "id": "8.6.4",
+              "title": "答案与解析",
+              "page": 388,
+              "bookPage": 377,
+              "kind": "answer",
+              "chapter": 8,
+              "star": false
+            }
+          ],
+          "guide": [
+            "把复杂度、稳定性、初始有序程度和存储条件放在一起比较。",
+            "为小规模、近乎有序、大规模及链式存储四种场景选择排序方法并解释。",
+            "排序比较 时间 空间 稳定性 适用场景"
+          ],
+          "prereq": [
+            "8.2",
+            "8.3",
+            "8.4",
+            "8.5"
+          ]
+        },
+        {
+          "id": "8.7",
+          "title": "外部排序",
+          "page": 391,
+          "bookPage": 380,
+          "kind": "topic",
+          "chapter": 8,
+          "star": false,
+          "children": [
+            {
+              "id": "8.7.1",
+              "title": "外部排序的基本概念",
+              "page": 391,
+              "bookPage": 380,
+              "kind": "topic",
+              "chapter": 8,
+              "star": false
+            },
+            {
+              "id": "8.7.2",
+              "title": "外部排序的方法",
+              "page": 392,
+              "bookPage": 381,
+              "kind": "topic",
+              "chapter": 8,
+              "star": false
+            },
+            {
+              "id": "8.7.3",
+              "title": "多路平衡归并与败者树",
+              "page": 393,
+              "bookPage": 382,
+              "kind": "topic",
+              "chapter": 8,
+              "star": false
+            },
+            {
+              "id": "8.7.4",
+              "title": "置换-选择排序（生成初始归并段）",
+              "page": 394,
+              "bookPage": 383,
+              "kind": "topic",
+              "chapter": 8,
+              "star": false
+            },
+            {
+              "id": "8.7.5",
+              "title": "最佳归并树",
+              "page": 395,
+              "bookPage": 384,
+              "kind": "topic",
+              "chapter": 8,
+              "star": false,
+              "focus": "最佳归并树",
+              "tip": "以归并段长度为权值，按归并路数构造最优树；必要时补零权虚段后再合并。"
+            },
+            {
+              "id": "8.7.6",
+              "title": "本节试题精选",
+              "page": 396,
+              "bookPage": 385,
+              "kind": "exercise",
+              "chapter": 8,
+              "star": false
+            },
+            {
+              "id": "8.7.7",
+              "title": "答案与解析",
+              "page": 397,
+              "bookPage": 386,
+              "kind": "answer",
+              "chapter": 8,
+              "star": false
+            }
+          ],
+          "guide": [
+            "外部排序主要考虑 I/O 次数与归并组织。",
+            "由初始归并段数和归并路数求趟数，并构造最佳归并树。",
+            "外部排序 败者树 置换选择 归并段 最佳归并树 I/O"
+          ],
+          "prereq": [
+            "8.5",
+            "5.5"
+          ]
+        },
+        {
+          "id": "8.review",
+          "title": "归纳总结",
+          "page": 401,
+          "bookPage": 390,
+          "kind": "summary",
+          "chapter": 8,
+          "children": [],
+          "guide": [],
+          "prereq": [],
+          "star": false
+        },
+        {
+          "id": "8.extend",
+          "title": "思维拓展",
+          "page": 402,
+          "bookPage": 391,
+          "kind": "summary",
+          "chapter": 8,
+          "children": [],
+          "guide": [],
+          "prereq": [],
+          "star": false
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-03",
+  "correctionNote": "第6章原章书签指向 PDF 第206页，已对照正文修正为第205页；各节书签保持原页。"
+}

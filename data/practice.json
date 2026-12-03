@@ -1,0 +1,146 @@
+[
+  {
+    "subject": "数据结构",
+    "slug": "ds",
+    "pdf": "原创示例（非教材原题）",
+    "units": [
+      {
+        "id": "demo",
+        "title": "栈与队列",
+        "chapter": "原创示例",
+        "questions": [
+          {
+            "id": "ds-demo-12",
+            "number": 12,
+            "group": "choice",
+            "note": "原创演示题，用于展示折叠交互。",
+            "search": "一个初始为空的栈依次执行 push(4)、push(7)、pop()、push(9)。此时栈顶元素是什么？\nA. 4　B. 7　C. 9　D. 栈为空",
+            "question": [
+              {
+                "text": "一个初始为空的栈依次执行 push(4)、push(7)、pop()、push(9)。此时栈顶元素是什么？\nA. 4　B. 7　C. 9　D. 栈为空"
+              }
+            ],
+            "answer": [
+              {
+                "text": "C"
+              }
+            ],
+            "explanation": [
+              {
+                "text": "栈遵循后进先出。压入 4 和 7 后，pop 移除 7，再压入 9，栈顶为 9。"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "计算机组成原理",
+    "slug": "co",
+    "pdf": "原创示例（非教材原题）",
+    "units": [
+      {
+        "id": "demo",
+        "title": "存储容量",
+        "chapter": "原创示例",
+        "questions": [
+          {
+            "id": "co-demo-12",
+            "number": 12,
+            "group": "choice",
+            "note": "原创演示题，用于展示折叠交互。",
+            "search": "一个按字节编址的存储器有 12 根地址线，可寻址的容量是多少？\nA. 1 KiB　B. 2 KiB　C. 4 KiB　D. 12 KiB",
+            "question": [
+              {
+                "text": "一个按字节编址的存储器有 12 根地址线，可寻址的容量是多少？\nA. 1 KiB　B. 2 KiB　C. 4 KiB　D. 12 KiB"
+              }
+            ],
+            "answer": [
+              {
+                "text": "C"
+              }
+            ],
+            "explanation": [
+              {
+                "text": "12 位地址可以表示 2^12 = 4096 个地址。每个地址对应 1 字节，因此容量为 4096 B，即 4 KiB。"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "操作系统",
+    "slug": "os",
+    "pdf": "原创示例（非教材原题）",
+    "units": [
+      {
+        "id": "demo",
+        "title": "进程同步",
+        "chapter": "原创示例",
+        "questions": [
+          {
+            "id": "os-demo-12",
+            "number": 12,
+            "group": "choice",
+            "note": "原创演示题，用于展示折叠交互。",
+            "search": "两个进程需要互斥访问同一临界区。使用一个二元信号量时，其初值通常设为多少？\nA. -1　B. 0　C. 1　D. 2",
+            "question": [
+              {
+                "text": "两个进程需要互斥访问同一临界区。使用一个二元信号量时，其初值通常设为多少？\nA. -1　B. 0　C. 1　D. 2"
+              }
+            ],
+            "answer": [
+              {
+                "text": "C"
+              }
+            ],
+            "explanation": [
+              {
+                "text": "初值 1 表示临界资源可用。第一个进程执行 P 后进入临界区；另一个进程的 P 操作会阻塞，直到前者退出并执行 V。"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "计算机网络",
+    "slug": "net",
+    "pdf": "原创示例（非教材原题）",
+    "units": [
+      {
+        "id": "demo",
+        "title": "传输时延",
+        "chapter": "原创示例",
+        "questions": [
+          {
+            "id": "net-demo-12",
+            "number": 12,
+            "group": "choice",
+            "note": "原创演示题，用于展示折叠交互。",
+            "search": "忽略传播和排队时延，发送 1500 字节数据到 12 Mbit/s 链路，需要多少发送时间？采用十进制 Mbit/s。\nA. 0.1 ms　B. 0.5 ms　C. 1 ms　D. 10 ms",
+            "question": [
+              {
+                "text": "忽略传播和排队时延，发送 1500 字节数据到 12 Mbit/s 链路，需要多少发送时间？采用十进制 Mbit/s。\nA. 0.1 ms　B. 0.5 ms　C. 1 ms　D. 10 ms"
+              }
+            ],
+            "answer": [
+              {
+                "text": "C"
+              }
+            ],
+            "explanation": [
+              {
+                "text": "数据长度为 1500 × 8 = 12000 bit。发送时间 = 12000 / 12000000 s = 0.001 s，即 1 ms。"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

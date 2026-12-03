@@ -1,0 +1,15 @@
+# Personal study material must stay local
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.zip
+*.log
+.env
+.env.*
+private/
+local-data/
+tmp/
+__pycache__/
+node_modules/
